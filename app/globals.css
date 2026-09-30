@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-foam text-merlot font-sans antialiased; font-variant-numeric: lining-nums tabular-nums; }
+  ::selection { @apply bg-merlot text-foam; }
+  section[id] { scroll-margin-top: 76px; }
+}
+@layer components {
+  .eyebrow { @apply text-[11px] uppercase tracking-eyebrow; }
+  .h-display { @apply font-serif font-light leading-[1.02]; }
+  .btn { @apply inline-flex items-center justify-center whitespace-nowrap rounded-full px-7 py-4 text-xs uppercase tracking-label transition-colors; }
+  .btn-dark { @apply btn bg-merlot text-foam hover:bg-merlot-deep; }
+  .btn-light { @apply btn bg-foam text-merlot hover:bg-latte; }
+  .btn-ghost-light { @apply btn border border-foam/60 text-foam hover:bg-foam/10; }
+  .pill { @apply whitespace-nowrap rounded-full border px-4 py-2.5 text-xs uppercase tracking-[.14em] transition-colors; }
+}
