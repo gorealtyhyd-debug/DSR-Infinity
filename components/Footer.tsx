@@ -1,18 +1,45 @@
 import { SITE } from '@/lib/site';
+import { NAV } from '@/lib/data';
 
 export default function Footer() {
   return (
-    <footer className="flex flex-col gap-7 border-t border-merlot/15 px-5 pb-10 pt-12 sm:px-10 lg:px-[72px]">
-      <div className="grid items-start gap-10 md:grid-cols-2">
-        <div className="flex flex-col gap-2.5">
-          <span className="font-serif text-3xl uppercase leading-none tracking-[.14em]">DSR Infinity</span>
-          <span className="text-[11px] uppercase tracking-[.2em] text-taupe">{SITE.address.street}</span>
-          <span className="text-[11px] uppercase tracking-[.2em] text-taupe">{SITE.address.locality}, {SITE.address.city} {SITE.address.postalCode}</span>
+    <footer className="w-full max-w-full overflow-hidden border-t border-merlot/15 bg-foam px-4 pb-24 sm:pb-12 pt-10 sm:px-8 lg:px-12 xl:px-16 2xl:px-20">
+      <div className="w-full flex flex-col gap-6 sm:gap-7">
+        <div className="grid items-start gap-6 sm:gap-8 md:grid-cols-2">
+          <div className="flex flex-col gap-2">
+            <div className="flex items-center gap-2.5">
+              <span className="flex h-7 w-7 items-center justify-center bg-merlot pb-0.5 font-serif text-lg leading-none text-latte shadow-sm">
+                ∞
+              </span>
+              <span className="font-serif text-2xl sm:text-3xl uppercase leading-none tracking-[.14em] text-merlot">
+                DSR Infinity
+              </span>
+            </div>
+            <span className="text-[10px] sm:text-[11px] uppercase tracking-[.2em] text-merlot/80 font-medium mt-1">
+              Infinity by DSR Infra · Kondapur, West Hyderabad
+            </span>
+            <span className="text-[10px] sm:text-[11px] uppercase tracking-[.2em] text-taupe">
+              {SITE.address.street}, {SITE.address.locality}, {SITE.address.city} {SITE.address.postalCode}
+            </span>
+          </div>
+
+          <p className="max-w-[56ch] text-xs sm:text-[13px] leading-relaxed text-taupe md:ml-auto">
+            Disclaimer: RERA registration is coming soon (currently under process). This website is meant solely for informational purposes and presents official project collaterals for DSR Infinity Kondapur (Infinity by DSR Infra) through an authorised marketing channel partner. Images, floor plans, and amenities are artistic impressions and subject to technical refinements per Telangana RERA regulations.
+          </p>
         </div>
-        <p className="max-w-[56ch] text-[13px] leading-relaxed text-taupe">Disclaimer: This website is meant only for information purposes and should not be considered an official site. It belongs to an authorised channel partner. Images are artistic impressions; plans and areas are indicative.</p>
-      </div>
-      <div className="flex flex-wrap justify-between gap-4 border-t border-merlot/15 pt-5 text-[11px] uppercase tracking-[.18em] text-taupe">
-        <span>© {new Date().getFullYear()} DSR Infinity Kondapur</span><span>All images, plans and areas indicative</span>
+
+        <nav aria-label="Footer sections" className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-merlot/15 pt-4 text-[10px] sm:text-[11px] uppercase tracking-[.16em] text-taupe">
+          {NAV.map((n) => (
+            <a key={n.href} href={`/${n.href}`} className="hover:text-merlot transition-colors">
+              {n.label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-t border-merlot/15 pt-5 text-[10px] sm:text-[11px] uppercase tracking-[.16em] text-taupe">
+          <span>© {new Date().getFullYear()} DSR Infinity Kondapur · Infinity by DSR Infra · All Rights Reserved</span>
+          <span>Kondapur · Hyderabad 500084</span>
+        </div>
       </div>
     </footer>
   );

@@ -3,21 +3,49 @@ import EnquireButton from './EnquireButton';
 
 export default function Faq() {
   return (
-    <section id="faq" aria-labelledby="faq-title" className="grid items-start gap-12 border-t border-merlot/15 bg-sand px-5 py-16 sm:px-10 lg:grid-cols-2 lg:px-[72px] lg:py-24">
-      <div className="flex flex-col gap-4">
-        <p className="eyebrow text-taupe">FAQ</p>
-        <h2 id="faq-title" className="h-display text-[clamp(34px,4vw,58px)]">Questions buyers ask.</h2>
-        <EnquireButton className="btn-dark mt-2 self-start" context="Site visit">Book a site visit</EnquireButton>
-      </div>
-      <div className="border-t border-merlot/30">
-        {FAQ.map((f, i) => (
-          <details key={f.q} open={i === 0} className="group border-b border-merlot/20">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-5 py-5 font-serif text-[clamp(20px,1.8vw,24px)] leading-snug [&::-webkit-details-marker]:hidden">
-              <h3>{f.q}</h3><span className="font-sans text-lg group-open:hidden">+</span><span className="hidden font-sans text-lg group-open:inline">–</span>
-            </summary>
-            <p className="pb-5 pr-10 text-sm leading-relaxed text-taupe">{f.a}</p>
-          </details>
-        ))}
+    <section
+      id="faq"
+      aria-labelledby="faq-title"
+      className="w-full max-w-full overflow-hidden border-t border-merlot/15 bg-sand px-4 py-12 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 lg:py-20"
+    >
+      <div className="w-full grid items-start gap-8 sm:gap-12 lg:grid-cols-2">
+        <div className="flex flex-col gap-3.5 sm:gap-4">
+          <p className="eyebrow text-taupe">Frequently Asked Questions</p>
+          <h2
+            id="faq-title"
+            className="h-display text-[clamp(28px,4vw,54px)] leading-tight"
+          >
+            Questions buyers ask.
+          </h2>
+          <p className="text-xs sm:text-sm text-taupe max-w-[40ch]">
+            Clear answers regarding RERA status, payment structures, project timelines, and clubhouse entitlements.
+          </p>
+          <EnquireButton
+            className="btn-dark mt-2 w-full sm:w-auto self-start text-xs"
+            context="Site visit"
+          >
+            Book a site visit
+          </EnquireButton>
+        </div>
+
+        <div className="border-t border-merlot/25 divide-y divide-merlot/15">
+          {FAQ.map((f, i) => (
+            <details
+              key={f.q}
+              open={i === 0}
+              className="group"
+            >
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 py-3.5 sm:py-5 font-serif text-[clamp(17px,1.6vw,22px)] leading-snug [&::-webkit-details-marker]:hidden hover:text-merlot-deep transition-colors">
+                <span className="font-light">{f.q}</span>
+                <span className="font-sans text-xl shrink-0 group-open:hidden text-taupe">+</span>
+                <span className="hidden font-sans text-xl shrink-0 group-open:inline text-merlot">–</span>
+              </summary>
+              <p className="pb-4 sm:pb-5 pr-2 sm:pr-8 text-xs sm:text-sm leading-relaxed text-taupe">
+                {f.a}
+              </p>
+            </details>
+          ))}
+        </div>
       </div>
     </section>
   );

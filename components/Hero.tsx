@@ -1,36 +1,94 @@
 import Image from 'next/image';
 import EnquireButton from './EnquireButton';
+import HeroBackgroundVideo from './HeroBackgroundVideo';
 
-const stats = [['11 Acres', 'Land parcel'], ['2,000', 'Residences'], ['G+49', 'Sky towers'], ['70K', 'Sq.ft clubhouse']];
+const stats = [
+  ['11 Acres', 'Land parcel'],
+  ['2,000', 'Residences'],
+  ['G+49', 'Sky towers'],
+  ['70K', 'Sq.ft clubhouse'],
+];
 
 export default function Hero() {
   return (
-    <section id="top" aria-labelledby="hero-title" className="relative flex min-h-[min(90vh,860px)] items-end overflow-hidden">
-      <Image src="/assets/images/exterior.jpg" alt="DSR Infinity sky towers at dusk on Narne Estates Road, Kondapur" fill priority sizes="100vw" className="object-cover object-[50%_35%]" />
-      <div className="absolute inset-0 bg-gradient-to-t from-merlot-deep/90 via-merlot-deep/50 to-merlot-deep/20" />
-      <div className="relative flex max-w-[1100px] animate-rise flex-col gap-6 px-5 py-10 text-foam sm:px-10 lg:px-[72px] lg:py-20">
-        <p className="flex items-center gap-3.5 text-[11px] uppercase tracking-eyebrow"><span className="block h-px w-[46px] bg-foam" />Kondapur, Hyderabad · EOI now open</p>
-        <h1 id="hero-title" className="h-display text-[clamp(48px,7vw,108px)] leading-[.94]">
-          <span className="sr-only">DSR Infinity Kondapur — </span>One address,<br /><em className="italic">infinitely</em> lived.
+    <section
+      id="top"
+      aria-labelledby="hero-title"
+      className="relative flex min-h-[min(90vh,860px)] items-end w-full max-w-full overflow-hidden"
+    >
+      <Image
+        src="/assets/images/exterior.jpg"
+        alt="DSR Infinity Kondapur — Infinity by DSR Infra sky towers at dusk on Narne Estates Road"
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover object-[50%_35%]"
+      />
+      <HeroBackgroundVideo />
+      <div className="absolute inset-0 bg-gradient-to-t from-merlot-deep/95 via-merlot-deep/55 to-merlot-deep/25" />
+
+      <div className="relative flex w-full animate-rise flex-col gap-4 sm:gap-6 px-4 py-8 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 lg:py-20 text-foam">
+        <p className="flex flex-wrap items-center gap-2 sm:gap-3 text-[10px] sm:text-[11px] uppercase tracking-eyebrow text-foam/90">
+          <span className="hidden sm:block h-px w-[36px] bg-foam/80" />
+          <span>Infinity by DSR Infra</span>
+          <span aria-hidden="true">·</span>
+          <span>Kondapur, Hyderabad</span>
+          <span aria-hidden="true">·</span>
+          <span className="text-latte font-medium">New Launch EOI</span>
+        </p>
+
+        <h1
+          id="hero-title"
+          className="h-display text-[clamp(32px,6vw,108px)] leading-[.96] text-wrap:balance"
+        >
+          <span className="sr-only">DSR Infinity Kondapur (Infinity by DSR Infra) — </span>
+          One address,<br />
+          <em className="italic font-light">infinitely</em> lived.
         </h1>
-        <p className="max-w-[54ch] text-[clamp(15px,1.2vw,19px)] leading-relaxed text-foam/90">2,000 hyper-luxury residences in G+49 sky towers across 11 acres — around a 70,000 sq.ft. clubhouse shaped by Earth, Water, Fire, Space and Air.</p>
-        <div className="flex max-w-[640px] flex-wrap bg-foam text-merlot">
-          <div className="flex flex-[1_1_240px] flex-col gap-1 px-6 py-4">
-            <span className="text-[10px] uppercase tracking-[.28em] text-taupe">Residences starting at</span>
-            <span className="text-[clamp(32px,3.8vw,46px)] font-light leading-none">₹1.45 Cr<span className="ml-2.5 text-xs uppercase tracking-[.16em] text-taupe">onwards</span></span>
+
+        <p className="max-w-[56ch] text-[clamp(14px,1.2vw,19px)] leading-relaxed text-foam/90">
+          DSR Infinity Kondapur presents 2,000 hyper-luxury residences in G+49 sky towers across 11 acres — around a 70,000 sq.ft. clubhouse shaped by Earth, Water, Fire, Space and Air.
+        </p>
+
+        {/* Pricing Banner - Fully responsive on mobile */}
+        <div className="flex max-w-[640px] w-full flex-col sm:flex-row bg-foam text-merlot shadow-2xl rounded-xs overflow-hidden">
+          <div className="flex flex-1 flex-col gap-0.5 px-4 py-3 sm:px-6 sm:py-4">
+            <span className="text-[9px] sm:text-[10px] uppercase tracking-[.22em] text-taupe font-medium">
+              Residences starting at
+            </span>
+            <span className="text-[clamp(26px,3.8vw,46px)] font-light leading-none">
+              ₹1.55 Cr
+              <span className="ml-2 text-xs uppercase tracking-[.14em] text-taupe font-normal">
+                onwards + PLC
+              </span>
+            </span>
+            <span className="text-[10px] sm:text-[11px] text-taupe mt-0.5">
+              2.5, 3, 3.5 &amp; 4 BHK · 1,550 to 3,060 Sq.Ft. Saleable
+            </span>
           </div>
-          <div className="flex flex-[0_1_220px] flex-col justify-center gap-1 bg-merlot px-6 py-4 text-foam">
-            <span className="text-[10px] uppercase tracking-[.28em] text-latte">New launch</span>
-            <span className="text-sm leading-snug">Priority unit selection · 0% brokerage</span>
+
+          <div className="flex items-center bg-sand px-4 py-3 sm:px-6 sm:py-4">
+            <EnquireButton
+              context="Hero Pricing Banner"
+              className="btn-dark w-full sm:w-auto text-xs py-3 px-6 justify-center"
+            >
+              Get Pricing &amp; Floor Plans
+            </EnquireButton>
           </div>
         </div>
-        <div className="flex flex-wrap gap-3.5">
-          <EnquireButton className="btn-light">Enquire now</EnquireButton>
-          <a href="#plans" className="btn-ghost-light">Floor plans</a>
-          <a href="#pricing" className="btn-ghost-light">Pricing</a>
-        </div>
-        <dl className="grid max-w-[720px] grid-cols-2 gap-6 border-t border-foam/30 pt-6 sm:grid-cols-4">
-          {stats.map(([v, k]) => (<div key={k} className="flex flex-col-reverse"><dt className="mt-1.5 text-[10px] uppercase tracking-[.22em] text-foam/80">{k}</dt><dd className="text-[38px] font-light leading-none">{v}</dd></div>))}
+
+        {/* Four Key Metrics */}
+        <dl className="mt-2 grid grid-cols-2 gap-4 border-t border-foam/20 pt-4 sm:grid-cols-4 sm:gap-8 max-w-[700px]">
+          {stats.map(([val, lbl]) => (
+            <div key={lbl} className="flex flex-col">
+              <dt className="text-[9px] sm:text-[10px] uppercase tracking-[.18em] text-foam/70 order-2">
+                {lbl}
+              </dt>
+              <dd className="font-serif text-2xl sm:text-3xl text-latte order-1 leading-tight">
+                {val}
+              </dd>
+            </div>
+          ))}
         </dl>
       </div>
     </section>

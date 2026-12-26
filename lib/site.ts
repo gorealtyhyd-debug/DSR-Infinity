@@ -1,11 +1,12 @@
 export const SITE = {
-  name: 'DSR Infinity Kondapur',
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dsrinfinitykondapur.com',
-  title: 'DSR Infinity Kondapur | 2.5, 3, 3.5 & 4 BHK Luxury Apartments from ₹1.45 Cr',
+  name: 'DSR Infinity Kondapur | Infinity by DSR Infra',
+  shortName: 'DSR Infinity',
+  url: 'https://infinitybydsrinfra.com',
+  domain: 'infinitybydsrinfra.com',
+  title: 'DSR Infinity Kondapur | Infinity by DSR Infra — 2.5–4 BHK',
   description:
-    'DSR Infinity, Kondapur, Hyderabad: 2,000 luxury 2.5–4 BHK residences (1,450–3,033 sq.ft.) in G+49 towers on 11 acres with a 70,000 sq.ft. Five Elements clubhouse. Prices from ₹1.45 Cr. Possession Dec 2031.',
-  phone: '+91-00000-00000',
-  email: 'sales@dsrinfinitykondapur.com',
+    'DSR Infinity Kondapur (Infinity by DSR Infra): luxury 2.5–4 BHK apartments (1,550–3,060 sq.ft.) from ₹1.55 Cr + PLC. View floor plans & cost sheet.',
+  reraStatus: 'Coming Soon (Under Process)',
   address: {
     street: 'Narne Estates Road, Serilingampalle',
     locality: 'Kondapur',
@@ -15,8 +16,9 @@ export const SITE = {
     postalCode: '500084',
     country: 'IN',
   },
-  // TODO: confirm exact site coordinates before launch
-  geo: { lat: 17.4655, lng: 78.3565 },
-  developer: 'DSR Group',
+  geo: { lat: 17.4844072, lng: 78.3397655 },
+  mapsUrl: 'https://maps.app.goo.gl/fkTcW8wETo3fF8ur9',
+  crmWebhookUrl: 'https://www.privyr.com/api/v1/incoming-leads/0vZfjMQw/bKY9JFdX',
+  developer: 'DSR Infra (DSR Group)',
   locale: 'en_IN',
 } as const;

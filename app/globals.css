@@ -3,17 +3,52 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
-  body { @apply bg-foam text-merlot font-sans antialiased; font-variant-numeric: lining-nums tabular-nums; }
-  ::selection { @apply bg-merlot text-foam; }
-  section[id] { scroll-margin-top: 76px; }
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-foam text-merlot font-sans antialiased;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  ::selection {
+    @apply bg-merlot text-foam;
+  }
+  section[id] {
+    scroll-margin-top: 72px;
+  }
 }
+
 @layer components {
-  .eyebrow { @apply text-[11px] uppercase tracking-eyebrow; }
-  .h-display { @apply font-serif font-light leading-[1.02]; }
-  .btn { @apply inline-flex items-center justify-center whitespace-nowrap rounded-full px-7 py-4 text-xs uppercase tracking-label transition-colors; }
-  .btn-dark { @apply btn bg-merlot text-foam hover:bg-merlot-deep; }
-  .btn-light { @apply btn bg-foam text-merlot hover:bg-latte; }
-  .btn-ghost-light { @apply btn border border-foam/60 text-foam hover:bg-foam/10; }
-  .pill { @apply whitespace-nowrap rounded-full border px-4 py-2.5 text-xs uppercase tracking-[.14em] transition-colors; }
+  .eyebrow {
+    @apply text-[10px] sm:text-[11px] uppercase tracking-eyebrow font-medium;
+  }
+  .h-display {
+    @apply font-serif font-light leading-[1.02];
+  }
+  .btn {
+    @apply inline-flex items-center justify-center whitespace-nowrap rounded-full px-6 py-3.5 sm:px-7 sm:py-4 text-xs uppercase tracking-label transition-colors min-h-[44px];
+  }
+  .btn-dark {
+    @apply btn bg-merlot text-foam hover:bg-merlot-deep;
+  }
+  .btn-light {
+    @apply btn bg-foam text-merlot hover:bg-latte;
+  }
+  .btn-ghost-light {
+    @apply btn border border-foam/60 text-foam hover:bg-foam/10;
+  }
+  .pill {
+    @apply whitespace-nowrap rounded-full border px-3.5 py-2 sm:px-4 sm:py-2.5 text-xs uppercase tracking-[.14em] transition-colors min-h-[40px] inline-flex items-center justify-center;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .safe-area-pb {
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+  }
 }

@@ -1,20 +1,27 @@
-# DSR Infinity Kondapur
+# DSR Infinity Kondapur — Infinity by DSR Infra
 
-> DSR Infinity is a new-launch luxury residential project by DSR Group on Narne Estates Road, Kondapur, Hyderabad, Telangana 500084, India. 2,000 residences (2.5, 3, 3.5 and 4 BHK; 1,450–3,033 sq.ft.) in five towers up to G+49 on 11 acres, around a 70,000 sq.ft. "Five Elements" clubhouse. Prices from ₹1.45 Cr (all-inclusive up to ₹3.04 Cr). Target possession 01 December 2031.
+> DSR Infinity Kondapur (Infinity by DSR Infra) is a new-launch luxury residential gated community by DSR Infra (DSR Group) on Narne Estates Road, Serilingampalle, Kondapur, Hyderabad, Telangana 500084, India. Spanning 11 acres with 2,000 residences (2.5, 3, 3.5 & 4 BHK; 1,550–3,060 sq.ft. saleable) across five sky towers up to G+49 floors, centered around a 70,000 sq.ft. Five Elements clubhouse. Official website: https://infinitybydsrinfra.com/
 
-## Key facts
-- Developer: DSR Group
-- Address: Narne Estates Road, Serilingampalle, Kondapur, Hyderabad 500084
-- Land: 11 acres · Towers: 5 (G+38 / G+44 / G+49) · Units: 2,000
-- Unit A: 1,450 sq.ft (2 & 3 BHK; North, East, West)
-- Unit B: 1,766–1,799 sq.ft (3 BHK; East, West)
-- Unit C: 2,187–2,196 sq.ft (3 BHK; East, West, North)
-- Unit D: 2,567 sq.ft (3.5 BHK; East, West)
-- Unit E: 3,033 sq.ft (4 BHK; East, West)
-- Clubhouse: 70,000 sq.ft., five wings — Earth (gardens), Water (infinity & hydrotherapy pools), Fire (gym, infrared sauna), Space (star lounge, meditation), Air (sky decks, oxygen lounge)
-- Pricing basis: ₹9,000/sq.ft base; floor rise ₹30/sq.ft/floor (10–19), ₹50/sq.ft/floor (20+); East PLC ₹150/sq.ft; infrastructure ₹250/sq.ft; car parking ₹4,00,000
-- Home loans: SBI, HDFC, ICICI, Axis, Kotak, Bank of Baroda, Citi, Union Bank
-- Distances: KIMS 5 min · GSM Mall 6 min · Lingampalli station 7 min · University of Hyderabad 8 min · HITEC City 10 min · Financial District 15 min · RGIA 35 min
+## Key Facts
+- Project Name: DSR Infinity (Infinity by DSR Infra / DSR Infinity Kondapur)
+- Developer: DSR Infra (DSR Group)
+- Website: https://infinitybydsrinfra.com/
+- Address: Narne Estates Road, Serilingampalle, Kondapur, Hyderabad, Telangana 500084
+- Land Area: 11 acres · Towers: 5 (G+38 / G+44 / G+49) · Total Units: 2,000
+- Unit A: 1,550 sq.ft (2 & 3 BHK; North, East, West)
+- Unit B: 1,899 sq.ft (3 BHK; East, West)
+- Unit C: 2,056 / 2,090 / 2,299 sq.ft (3 BHK Luxury; West, East, North)
+- Unit D: 2,575 sq.ft (3.5 BHK; East, West)
+- Unit E: 3,060 sq.ft (4 BHK Sky Suite; East, West)
+- Clubhouse: 70,000 sq.ft. Five Elements (Pancha Bhoota) clubhouse — Earth (gardens), Water (infinity & hydrotherapy pools), Fire (gym, infrared sauna), Space (star lounge, meditation), Air (sky decks, oxygen lounge)
+- Pricing: Starting ₹1.55 Cr onwards + PLC; base ₹9,000/sq.ft; floor rise ₹30/sq.ft/floor (10–19), ₹50/sq.ft/floor (20+); East PLC ₹150/sq.ft; infrastructure ₹250/sq.ft; car parking ₹4,00,000
+- Possession Target: 01 December 2031
+- Home Loans: Pre-approved by SBI, HDFC, ICICI, Axis, Kotak, Bank of Baroda, Citi, Union Bank
+- Connectivity: KIMS 5 min · GSM Mall 6 min · Lingampalli station 7 min · University of Hyderabad 8 min · HITEC City 10 min · Financial District 15 min · RGIA 35 min
 
-## Pages
-- [Home](/): overview, five wings, floor plans, amenities, location, pricing, FAQ
+## Official Sections & Documentation
+- [DSR Infinity Kondapur Home](https://infinitybydsrinfra.com/): Overview, Five Elemental Wings, Design Plan & Floor Plans, Amenities, Location Map, Price Estimator, and FAQ
+- [Design Plan of DSR Infinity](https://infinitybydsrinfra.com/#design-plan): Dimensioned 2, 3, 3.5 & 4 BHK floor plans across 14 Vastu layouts
+- [Five Wings Clubhouse](https://infinitybydsrinfra.com/#wings): Pancha Bhoota themed 70,000 sq.ft. clubhouse
+- [DSR Infinity Pricing](https://infinitybydsrinfra.com/#pricing): Interactive floor-rise and cost sheet estimator
+- [Full Specification Sheet (LLMs Full)](https://infinitybydsrinfra.com/llms-full.txt): Complete unit sizes, pricing breakdown, amenities, location distances, and buyer FAQs

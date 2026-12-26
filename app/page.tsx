@@ -15,7 +15,7 @@ export default function Page() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildSchema()) }} />
       <Header />
-      <main>
+      <main className="w-full max-w-full overflow-x-hidden">
         <Hero />
         <Overview />
         <FiveWings />

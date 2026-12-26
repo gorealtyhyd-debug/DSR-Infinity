@@ -170,7 +170,13 @@
       el.addEventListener('pointermove', e => { const r = el.getBoundingClientRect(); trx = ((e.clientY - r.top) / r.height - 0.5) * 0.35; try_ = ((e.clientX - r.left) / r.width - 0.5) * 0.5; if (drag) spin = drag.sx + (e.clientX - drag.x) * 0.01; });
       const up = () => { drag = null; el.style.cursor = 'grab'; };
       el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up); el.addEventListener('pointerleave', () => { trx = 0; try_ = 0; });
-      const resize = () => { const w = Math.max(10, this.clientWidth), h = Math.max(10, this.clientHeight); renderer.setSize(w, h, false); cam.aspect = w / h; cam.position.z = w / h < 1 ? 7.6 / (w / h) * 0.9 : 7.6; cam.updateProjectionMatrix(); };
+      const resize = () => {
+        const w = Math.max(10, this.clientWidth), h = Math.max(10, this.clientHeight);
+        renderer.setSize(w, h, false);
+        cam.aspect = w / h;
+        cam.position.z = this.mini ? 3.4 : (w / h < 1 ? 7.6 / (w / h) * 0.9 : 7.6);
+        cam.updateProjectionMatrix();
+      };
       this.ro = new ResizeObserver(resize); this.ro.observe(this); resize();
       this.vis = true;
       if ('IntersectionObserver' in window) { this.io = new IntersectionObserver(es => es.forEach(e => this.vis = e.isIntersecting)); this.io.observe(this); }

@@ -1,0 +1,28 @@
+# Robots.txt for https://infinitybydsrinfra.com/
+# Standard Search Crawlers
+User-agent: *
+Allow: /
+
+# Generative AI & Answer Engine Crawlers (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://infinitybydsrinfra.com/sitemap.xml

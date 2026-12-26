@@ -37,6 +37,7 @@ ErrorDocument 404 /404.html
   AddType application/manifest+json .webmanifest
   AddType text/plain .txt
   AddType font/woff2 .woff2
+  AddType video/mp4 .mp4
 </IfModule>
 
 <IfModule mod_deflate.c>
@@ -57,6 +58,7 @@ ErrorDocument 404 /404.html
   ExpiresByType image/webp "access plus 6 months"
   ExpiresByType image/svg+xml "access plus 6 months"
   ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 6 months"
 </IfModule>
 
 <IfModule mod_headers.c>
