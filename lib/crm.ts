@@ -19,16 +19,10 @@ export const DEFAULT_PRIVYR_WEBHOOK_URL =
   'https://www.privyr.com/api/v1/incoming-leads/0vZfjMQw/bKY9JFdX';
 
 /**
- * Returns a sanitized webhook URL safely handling any quotes, whitespace, or hash fragments
+ * Returns the verified active Privyr CRM webhook URL.
+ * Hardcoded to prevent stale build-environment variables from overriding the active endpoint.
  */
 export function getSanitizedWebhookUrl(): string {
-  const envUrl = process.env.NEXT_PUBLIC_PRIVYR_WEBHOOK_URL;
-  if (envUrl) {
-    const cleaned = String(envUrl).trim().replace(/^["'\s]+|["',\s]+$/g, '').split('#')[0];
-    if (cleaned.startsWith('http')) {
-      return cleaned;
-    }
-  }
   return DEFAULT_PRIVYR_WEBHOOK_URL;
 }
 
@@ -58,24 +52,40 @@ export async function submitLeadToPrivyr(data: LeadFormData): Promise<LeadSubmit
   let isSuccess = false;
   const webhookUrl = getSanitizedWebhookUrl();
 
-  // Direct submission to Privyr CRM Webhook (standard across all your projects)
+  // Direct submission to Privyr CRM Webhook
   try {
     const directRes = await fetch(webhookUrl, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
       body: JSON.stringify(leadPayload),
+      keepalive: true,
     });
 
     const directText = await directRes.text();
-    let directData: any = null;
+    let directData: { success?: boolean | string; status?: string } | null = null;
     try {
       directData = JSON.parse(directText);
     } catch {
       // Non-JSON response
     }
 
-    if (directRes.ok || (directData && (directData.success || directData.status === 'success'))) {
+    const explicitFailure =
+      directData !== null &&
+      (directData.success === false ||
+        String(directData.success ?? '').toLowerCase() === 'false');
+    const explicitSuccess =
+      directData !== null &&
+      (directData.success === true ||
+        String(directData.success ?? '').toLowerCase() === 'true' ||
+        String(directData.status ?? '').toLowerCase() === 'success');
+
+    if ((directRes.ok && !explicitFailure) || explicitSuccess) {
       isSuccess = true;
+    } else {
+      console.warn('Privyr CRM rejected lead submission:', directRes.status, directText);
     }
   } catch (directErr) {
     console.warn('Direct Privyr fetch encountered an issue, trying beacon:', directErr);
