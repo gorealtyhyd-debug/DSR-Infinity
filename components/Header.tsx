@@ -110,10 +110,10 @@ export default function Header() {
           role="dialog"
           aria-modal="true"
           aria-label="Site Navigation"
-          className="fixed inset-0 z-50 xl:hidden flex flex-col bg-foam/98 backdrop-blur-lg animate-rise max-w-full overflow-hidden"
+          className="fixed inset-0 z-[60] xl:hidden flex flex-col bg-foam text-merlot animate-rise max-w-full overflow-hidden shadow-2xl"
         >
           {/* Drawer Header */}
-          <div className="flex items-center justify-between border-b border-merlot/15 px-4 py-3 sm:px-6">
+          <div className="flex items-center justify-between border-b border-merlot/15 bg-foam px-4 py-3 sm:px-6">
             <Link
               href="/"
               className="flex items-center gap-2.5"
@@ -130,16 +130,16 @@ export default function Header() {
               type="button"
               onClick={() => setMobileMenuOpen(false)}
               aria-label="Close menu"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-merlot/25 text-merlot hover:bg-merlot/10"
+              className="flex h-9 w-9 items-center justify-center rounded-full border border-merlot/30 bg-sand/70 text-merlot hover:bg-merlot hover:text-foam transition-colors"
             >
               <X className="h-5 w-5" />
             </button>
           </div>
 
           {/* Drawer Navigation Links */}
-          <nav className="flex-1 overflow-y-auto px-5 py-6">
-            <p className="eyebrow text-taupe mb-3">Explore Residence</p>
-            <ul className="flex flex-col divide-y divide-merlot/10">
+          <nav className="flex-1 overflow-y-auto bg-foam px-5 py-6">
+            <p className="eyebrow text-merlot/70 mb-3">Explore Residence</p>
+            <ul className="flex flex-col divide-y divide-merlot/15">
               {NAV.map((n) => (
                 <li key={n.href}>
                   <a
@@ -148,7 +148,7 @@ export default function Header() {
                     className="flex items-center justify-between py-3.5 text-base font-medium tracking-[.04em] text-merlot hover:text-merlot-deep transition-colors"
                   >
                     <span>{n.label}</span>
-                    <ArrowRight className="h-4 w-4 text-taupe" />
+                    <ArrowRight className="h-4 w-4 text-merlot/65" />
                   </a>
                 </li>
               ))}
@@ -169,7 +169,7 @@ export default function Header() {
             </div>
 
             <div className="mt-6 text-center">
-              <span className="text-[10px] uppercase tracking-[.2em] text-taupe">
+              <span className="text-[10px] uppercase tracking-[.2em] text-merlot/70">
                 Narne Estates Road · Kondapur · Hyderabad
               </span>
             </div>
