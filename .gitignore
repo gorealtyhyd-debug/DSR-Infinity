@@ -3,6 +3,5 @@ node_modules
 .next-dev
 dist
 out
-hostinger-public_html.zip
 .env*.local
 

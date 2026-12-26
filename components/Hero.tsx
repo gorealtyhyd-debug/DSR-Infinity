@@ -1,6 +1,5 @@
 import Image from 'next/image';
 import EnquireButton from './EnquireButton';
-import HeroBackgroundVideo from './HeroBackgroundVideo';
 
 const stats = [
   ['11 Acres', 'Land parcel'],
@@ -24,7 +23,6 @@ export default function Hero() {
         sizes="100vw"
         className="object-cover object-[50%_35%]"
       />
-      <HeroBackgroundVideo />
       <div className="absolute inset-0 bg-gradient-to-t from-merlot-deep/95 via-merlot-deep/55 to-merlot-deep/25" />
 
       <div className="relative flex w-full animate-rise flex-col gap-4 sm:gap-6 px-4 py-8 sm:px-8 lg:px-12 xl:px-16 2xl:px-20 lg:py-20 text-foam">

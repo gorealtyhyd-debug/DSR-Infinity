@@ -53,7 +53,6 @@ export function buildSchema() {
           width: 1376,
           height: 768,
         },
-        video: { '@id': id('hero-video') },
         speakable: {
           '@type': 'SpeakableSpecification',
           cssSelector: ['#hero-title', '#overview-title', '#plans-title', '#location-title', '#faq-title'],
@@ -94,6 +93,8 @@ export function buildSchema() {
         name: 'DSR Infinity Kondapur',
         alternateName: [
           'DSR Infinity',
+          'Infinity Kondapur',
+          'Infinity by DSR Kondapur',
           'Infinity by DSR Infra',
           'DSR Infinity by DSR Infra',
           'DSR Kondapur Apartments',
@@ -165,22 +166,6 @@ export function buildSchema() {
             unitCode: 'FTK',
           },
         })),
-      },
-      {
-        '@type': 'VideoObject',
-        '@id': id('hero-video'),
-        name: 'DSR Infinity Kondapur — Five Elements Luxury Preview',
-        description:
-          'A 10-second showcase of DSR Infinity Kondapur (Infinity by DSR Infra): sunlit botanical gardens, glass-edged infinity pool, fitness and infrared wellness lounge, twilight sky-lounge, and sunrise rooftop yoga deck in West Hyderabad.',
-        thumbnailUrl: `${SITE.url}/assets/images/exterior.jpg`,
-        contentUrl: `${SITE.url}/assets/video/hero-preview.mp4`,
-        embedUrl: baseUrl,
-        uploadDate: '2026-12-26T00:00:00+05:30',
-        duration: 'PT10S',
-        encodingFormat: 'video/mp4',
-        width: 1280,
-        height: 720,
-        publisher: { '@id': id('org') },
       },
       {
         '@type': 'RealEstateListing',
