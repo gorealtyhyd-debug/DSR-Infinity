@@ -1,4 +1,8 @@
 node_modules
 .next
+.next-dev
+dist
 out
+hostinger-public_html.zip
 .env*.local
+
