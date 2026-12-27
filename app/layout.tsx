@@ -71,9 +71,9 @@ export const metadata: Metadata = {
     type: 'website',
     url: `${SITE.url}/`,
     siteName: 'DSR Infinity Kondapur | Infinity by DSR Infra',
-    title: 'DSR Infinity Kondapur | Infinity by DSR Infra',
+    title: SITE.title,
     description:
-      'Explore DSR Infinity Kondapur by DSR Infra — 2,000 luxury 2.5 to 4 BHK apartments (1,550–3,060 sq.ft.) from ₹1.55 Cr onwards + PLC.',
+      'Explore DSR Infinity Kondapur by DSR Infra — 2,000 luxury 3, 3.5 & 4 BHK apartments (1,550–3,060 sq.ft.) from ₹1.55 Cr onwards + PLC.',
     locale: SITE.locale,
     images: [
       {
@@ -92,9 +92,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'DSR Infinity Kondapur | Infinity by DSR Infra',
+    title: SITE.title,
     description:
-      'Luxury 2.5, 3, 3.5 & 4 BHK apartments (1,550–3,060 sq.ft.) at DSR Infinity Kondapur by DSR Infra. Starting ₹1.55 Cr onwards + PLC.',
+      'Luxury 3, 3.5 & 4 BHK apartments (1,550–3,060 sq.ft.) at DSR Infinity Kondapur by DSR Infra. Starting ₹1.55 Cr onwards + PLC.',
     images: [`${SITE.url}/assets/images/exterior.jpg`],
   },
   robots: {

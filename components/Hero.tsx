@@ -61,7 +61,7 @@ export default function Hero() {
               </span>
             </span>
             <span className="text-[10px] sm:text-[11px] text-taupe mt-0.5">
-              2.5, 3, 3.5 &amp; 4 BHK · 1,550 to 3,060 Sq.Ft. Saleable
+              3, 3.5 &amp; 4 BHK · 1,550 to 3,060 Sq.Ft. Saleable
             </span>
           </div>
 

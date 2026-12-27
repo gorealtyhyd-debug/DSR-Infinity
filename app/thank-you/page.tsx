@@ -42,7 +42,7 @@ const marqueeWords = [
   'Fire',
   'Space',
   'Air',
-  '2.5 · 3 · 3.5 · 4 BHK',
+  '3 · 3.5 · 4 BHK',
   'Priority Desk Active',
   'Direct Builder Pricing',
   'Target Dec 2031',
@@ -316,7 +316,7 @@ export default function ThankYouPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-merlot-deep/95 via-merlot-deep/40 to-transparent" />
               <div className="relative z-10 flex flex-col gap-1 text-foam">
                 <span className="text-[10px] uppercase tracking-[.22em] text-latte">Residences</span>
-                <span className="font-serif text-2xl leading-tight">2.5, 3, 3.5 &amp; 4 BHK Sky Suites</span>
+                <span className="font-serif text-2xl leading-tight">3, 3.5 &amp; 4 BHK Sky Suites</span>
                 <span className="text-xs text-foam/80 flex items-center gap-1 mt-1 group-hover:text-latte transition-colors">
                   <span>View dimensioned floor plans</span>
                   <ArrowRight className="h-3 w-3" />

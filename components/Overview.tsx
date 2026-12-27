@@ -3,7 +3,7 @@ import { FACTS, HIGHLIGHTS } from '@/lib/data';
 import EnquireButton from './EnquireButton';
 
 export default function Overview() {
-  const words = ['Earth', 'Water', 'Fire', 'Space', 'Air', '2.5 · 3 · 3.5 · 4 BHK', 'RERA Coming Soon', 'Possession Dec 2031'];
+  const words = ['Earth', 'Water', 'Fire', 'Space', 'Air', '3 · 3.5 · 4 BHK', 'RERA Coming Soon', 'Possession Dec 2031'];
   return (
     <>
       <div aria-hidden className="w-full max-w-full overflow-hidden whitespace-nowrap bg-merlot py-3 sm:py-3.5 text-foam">

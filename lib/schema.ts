@@ -170,7 +170,7 @@ export function buildSchema() {
       {
         '@type': 'RealEstateListing',
         '@id': id('listing'),
-        name: 'DSR Infinity Kondapur — Infinity by DSR Infra (2.5, 3, 3.5 & 4 BHK)',
+        name: 'DSR Infinity Kondapur — Infinity by DSR Infra (3, 3.5 & 4 BHK)',
         description: SITE.description,
         url: baseUrl,
         datePosted: '2026-07-11',

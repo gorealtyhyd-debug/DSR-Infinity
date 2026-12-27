@@ -3,9 +3,9 @@ export const SITE = {
   shortName: 'DSR Infinity',
   url: 'https://infinitybydsrinfra.com',
   domain: 'infinitybydsrinfra.com',
-  title: 'DSR Infinity Kondapur | Infinity by DSR Infra — 2.5–4 BHK',
+  title: 'DSR Infinity Kondapur | Infinity by DSR Infra — 3, 3.5, 4 BHK Apartments in Kondapur',
   description:
-    'DSR Infinity Kondapur (Infinity by DSR Infra): luxury 2.5–4 BHK apartments (1,550–3,060 sq.ft.) from ₹1.55 Cr + PLC. View floor plans & cost sheet.',
+    'DSR Infinity Kondapur (Infinity by DSR Infra): luxury 3, 3.5 & 4 BHK apartments (1,550–3,060 sq.ft.) from ₹1.55 Cr + PLC. View floor plans & cost sheet.',
   reraStatus: 'Coming Soon (Under Process)',
   address: {
     street: 'Narne Estates Road, Serilingampalle',

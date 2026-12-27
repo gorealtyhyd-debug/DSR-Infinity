@@ -14,7 +14,7 @@ export const FACTS = [
   { k: 'Land area', v: '11 acres' },
   { k: 'Residences', v: '2,000' },
   { k: 'Towers', v: '5 towers, G+38 / G+44 / G+49' },
-  { k: 'Configurations', v: '2.5, 3, 3.5 & 4 BHK' },
+  { k: 'Configurations', v: '3, 3.5 & 4 BHK' },
   { k: 'Unit sizes', v: '1,550 – 3,060 sq.ft. saleable' },
   { k: 'Clubhouse', v: '70,000 sq.ft. Five Elements clubhouse' },
   { k: 'Starting price', v: '₹1.55 Cr onwards + PLC' },
@@ -25,7 +25,7 @@ export const FACTS = [
 
 export const HIGHLIGHTS = [
   { title: '11-acre address', body: 'Five sky towers set in landscaped parkland, with residences from 1,550 to 3,060 sq.ft.' },
-  { title: '2,000 residences', body: '2.5, 3, 3.5 and 4 BHK homes rising to G+49 floors.' },
+  { title: '2,000 residences', body: '3, 3.5 and 4 BHK homes rising to G+49 floors.' },
   { title: '70,000 sq.ft clubhouse', body: 'A double-height wellness sanctuary with hydrotherapy pools and cryo pods.' },
   { title: 'Five elemental wings', body: 'Earth, Water, Fire, Space and Air — each shaping a dedicated wing.' },
   { title: 'Air & sky decks', body: 'High-altitude decks with sunrise yoga lawns and breathing observatories.' },
@@ -69,7 +69,7 @@ export const LOCATION = [
 
 export const FAQ = [
   { q: 'Who is the developer behind Infinity by DSR Infra (DSR Infinity Kondapur)?', a: 'DSR Infinity Kondapur — also known as Infinity by DSR Infra — is developed by DSR Infra (DSR Group), one of South India’s established luxury residential builders with landmark high-rise communities across Hyderabad and Bengaluru.' },
-  { q: 'What configurations and prices are offered at DSR Infinity Kondapur?', a: 'DSR Infinity Kondapur offers 2.5, 3, 3.5 and 4 BHK residences from 1,550 to 3,060 sq.ft. saleable across five sky towers (G+38/44/49) — exact sizes: 1,550 sq.ft (Unit A), 1,899 sq.ft (Unit B), 2,056 / 2,090 / 2,299 sq.ft (Unit C), 2,575 sq.ft (Unit D), and 3,060 sq.ft (Unit E) — with pricing starting at ₹1.55 Cr onwards + PLC.' },
+  { q: 'What configurations and prices are offered at DSR Infinity Kondapur?', a: 'DSR Infinity Kondapur offers 3, 3.5 and 4 BHK residences from 1,550 to 3,060 sq.ft. saleable across five sky towers (G+38/44/49) — exact sizes: 1,550 sq.ft (Unit A), 1,899 sq.ft (Unit B), 2,056 / 2,090 / 2,299 sq.ft (Unit C), 2,575 sq.ft (Unit D), and 3,060 sq.ft (Unit E) — with pricing starting at ₹1.55 Cr onwards + PLC.' },
   { q: 'Where can I check the Design Plan of DSR Infinity and floor plans?', a: 'All 14 dimensioned Vastu-compliant layouts across Units A, B, C, D and E (East, West and North facing) are available in the Design Plan of DSR Infinity section above, along with instant PDF brochure and cost sheet requests.' },
   { q: 'When is possession of DSR Infinity?', a: 'Target possession is 01 December 2031. Ground development and foundation work are underway as of July 2026.' },
   { q: 'Where exactly is DSR Infinity located?', a: 'DSR Infinity Kondapur is located on Narne Estates Road, Serilingampalle, Kondapur, Hyderabad 500084 — about 6 minutes to GSM Mall, 7 minutes to Lingampalli station and 10 minutes to HITEC City.' },
