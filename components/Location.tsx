@@ -13,9 +13,9 @@ export default function Location() {
         <p className="eyebrow text-taupe">Strategic Location</p>
         <h2
           id="location-title"
-          className="h-display text-[clamp(30px,4vw,58px)] leading-[1.05]"
+          className="h-display text-[clamp(28px,3.8vw,54px)] leading-[1.05]"
         >
-          Kondapur,<br />
+          DSR Infinity Kondapur Location,<br />
           at the centre of the west.
         </h2>
         <p className="max-w-[44ch] text-xs sm:text-[15px] leading-relaxed text-taupe">
@@ -52,6 +52,15 @@ export default function Location() {
             <span>
               {SITE.address.street}, {SITE.address.locality}, {SITE.address.city}, {SITE.address.region} {SITE.address.postalCode}
             </span>
+            <a
+              href={SITE.gbpUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-1 inline-flex items-center gap-1.5 text-[11px] font-medium uppercase tracking-[.14em] text-merlot underline underline-offset-4 hover:text-merlot-deep"
+            >
+              <span>View Verified Google Business Profile</span>
+              <ExternalLink className="h-3 w-3" />
+            </a>
           </div>
         </address>
       </div>

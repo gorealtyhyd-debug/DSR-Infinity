@@ -46,7 +46,10 @@ export const metadata: Metadata = {
   keywords: [
     'DSR Infinity',
     'DSR Infinity Kondapur',
+    'Infinity Kondapur',
+    'Infinity by DSR Kondapur',
     'Infinity by DSR Infra',
+    'DSR Infinity RERA P02400011218',
     'DSR Infra Kondapur',
     'DSR Group Hyderabad',
     'DSR Infinity floor plans',
@@ -73,7 +76,7 @@ export const metadata: Metadata = {
     siteName: 'DSR Infinity Kondapur | Infinity by DSR Infra',
     title: SITE.title,
     description:
-      'Explore DSR Infinity Kondapur by DSR Infra — 2,000 luxury 3, 3.5 & 4 BHK apartments (1,550–3,060 sq.ft.) from ₹1.55 Cr onwards + PLC.',
+      'Explore DSR Infinity Kondapur (TS RERA P02400011218) by DSR Infra — 2,000 luxury 3, 3.5 & 4 BHK apartments (1,880–3,060 sq.ft.) from ₹1.55 Cr onwards + PLC.',
     locale: SITE.locale,
     images: [
       {
@@ -94,7 +97,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: SITE.title,
     description:
-      'Luxury 3, 3.5 & 4 BHK apartments (1,550–3,060 sq.ft.) at DSR Infinity Kondapur by DSR Infra. Starting ₹1.55 Cr onwards + PLC.',
+      'TS RERA P02400011218: Luxury 3, 3.5 & 4 BHK apartments (1,880–3,060 sq.ft.) at DSR Infinity Kondapur by DSR Infra. Starting ₹1.55 Cr onwards + PLC.',
     images: [`${SITE.url}/assets/images/exterior.jpg`],
   },
   robots: {
@@ -121,6 +124,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN" className={`${serif.variable} ${sans.variable}`}>
       <head>
+        <link rel="preload" as="image" href="/assets/images/exterior.webp" type="image/webp" fetchPriority="high" />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="DSR Infinity Kondapur — LLM Summary" />
         {/* Meta Pixel Code */}
         <script

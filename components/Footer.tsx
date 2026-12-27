@@ -21,10 +21,30 @@ export default function Footer() {
             <span className="text-[10px] sm:text-[11px] uppercase tracking-[.2em] text-taupe">
               {SITE.address.street}, {SITE.address.locality}, {SITE.address.city} {SITE.address.postalCode}
             </span>
+            <span className="text-[10px] sm:text-[11px] uppercase tracking-[.18em] text-merlot font-medium mt-0.5">
+              TS RERA No.:{' '}
+              <a
+                href={SITE.reraUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:text-merlot-deep"
+              >
+                {SITE.reraNumber}
+              </a>
+            </span>
           </div>
 
           <p className="max-w-[56ch] text-xs sm:text-[13px] leading-relaxed text-taupe md:ml-auto">
-            Disclaimer: RERA registration is coming soon (currently under process). This website is meant solely for informational purposes and presents official project collaterals for DSR Infinity Kondapur (Infinity by DSR Infra) through an authorised marketing channel partner. Images, floor plans, and amenities are artistic impressions and subject to technical refinements per Telangana RERA regulations.
+            TS RERA Registration No.: <strong className="font-medium text-merlot">{SITE.reraNumber}</strong> (verify at{' '}
+            <a
+              href={SITE.reraUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 hover:text-merlot"
+            >
+              rera.telangana.gov.in
+            </a>
+            ). This website is meant solely for informational purposes and presents official project collaterals for DSR Infinity Kondapur (Infinity by DSR Infra) through an authorised marketing channel partner. Images, floor plans, and amenities are artistic impressions and subject to technical refinements per Telangana RERA regulations.
           </p>
         </div>
 
@@ -34,11 +54,19 @@ export default function Footer() {
               {n.label}
             </a>
           ))}
+          <a
+            href={SITE.gbpUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-merlot transition-colors"
+          >
+            Google Business Profile
+          </a>
         </nav>
 
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-t border-merlot/15 pt-5 text-[10px] sm:text-[11px] uppercase tracking-[.16em] text-taupe">
           <span>© {new Date().getFullYear()} DSR Infinity Kondapur · Infinity by DSR Infra · All Rights Reserved</span>
-          <span>Kondapur · Hyderabad 500084</span>
+          <span>TS RERA: {SITE.reraNumber} · Kondapur, Hyderabad 500084</span>
         </div>
       </div>
     </footer>

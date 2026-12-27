@@ -16,10 +16,11 @@ export default function Hero() {
       className="relative flex min-h-[min(90vh,860px)] items-end w-full max-w-full overflow-hidden"
     >
       <Image
-        src="/assets/images/exterior.jpg"
+        src="/assets/images/exterior.webp"
         alt="DSR Infinity Kondapur — Infinity by DSR Infra sky towers at dusk on Narne Estates Road"
         fill
         priority
+        fetchPriority="high"
         sizes="100vw"
         className="object-cover object-[50%_35%]"
       />
@@ -32,20 +33,19 @@ export default function Hero() {
           <span aria-hidden="true">·</span>
           <span>Kondapur, Hyderabad</span>
           <span aria-hidden="true">·</span>
-          <span className="text-latte font-medium">New Launch EOI</span>
+          <span className="text-latte font-medium">TS RERA: P02400011218</span>
         </p>
 
         <h1
           id="hero-title"
-          className="h-display text-[clamp(32px,6vw,108px)] leading-[.96] text-wrap:balance"
+          className="h-display text-[clamp(32px,5.6vw,96px)] leading-[.98] text-wrap:balance"
         >
-          <span className="sr-only">DSR Infinity Kondapur (Infinity by DSR Infra) — </span>
-          One address,<br />
+          DSR Infinity Kondapur,<br />
           <em className="italic font-light">infinitely</em> lived.
         </h1>
 
-        <p className="max-w-[56ch] text-[clamp(14px,1.2vw,19px)] leading-relaxed text-foam/90">
-          DSR Infinity Kondapur presents 2,000 hyper-luxury residences in G+49 sky towers across 11 acres — around a 70,000 sq.ft. clubhouse shaped by Earth, Water, Fire, Space and Air.
+        <p className="max-w-[58ch] text-[clamp(14px,1.2vw,19px)] leading-relaxed text-foam/90">
+          Infinity by DSR Infra presents 2,000 ultra-luxury 3, 3.5 &amp; 4 BHK residences in G+49 sky towers across 11 acres on Narne Estates Road — centered around a 70,000 sq.ft. clubhouse shaped by Earth, Water, Fire, Space and Air.
         </p>
 
         {/* Pricing Banner - Fully responsive on mobile */}
@@ -61,7 +61,7 @@ export default function Hero() {
               </span>
             </span>
             <span className="text-[10px] sm:text-[11px] text-taupe mt-0.5">
-              3, 3.5 &amp; 4 BHK · 1,550 to 3,060 Sq.Ft. Saleable
+              3, 3.5 &amp; 4 BHK · 1,880 to 3,060 Sq.Ft. Saleable
             </span>
           </div>
 

@@ -49,9 +49,9 @@ export default function Pricing() {
             <p className="eyebrow text-latte">Pricing</p>
             <h2
               id="pricing-title"
-              className="h-display mt-2 sm:mt-4 text-[clamp(28px,4vw,60px)]"
+              className="h-display mt-2 sm:mt-4 text-[clamp(28px,3.8vw,56px)]"
             >
-              Estimate your residence.
+              DSR Infinity Price &amp; Cost Sheet Estimator.
             </h2>
           </div>
           <span className="text-[10px] sm:text-[11px] uppercase tracking-[.18em] text-latte">

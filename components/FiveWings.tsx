@@ -118,10 +118,10 @@ export default function FiveWings() {
           <p className="eyebrow text-latte">Pancha Bhoota · The five elements</p>
           <h2
             id="wings-title"
-            className="h-display text-[clamp(32px,5vw,78px)] leading-[.98]"
+            className="h-display text-[clamp(30px,4.6vw,72px)] leading-[1.0]"
           >
-            Five wings on one<br />
-            <em className="italic text-latte">infinite</em> path.
+            Five Elements Clubhouse,<br />
+            one <em className="italic text-latte">infinite</em> path.
           </h2>
         </div>
         <p className="max-w-[42ch] text-xs sm:text-sm leading-relaxed text-foam/80">

@@ -13,12 +13,12 @@ export default function Faq() {
           <p className="eyebrow text-taupe">Frequently Asked Questions</p>
           <h2
             id="faq-title"
-            className="h-display text-[clamp(28px,4vw,54px)] leading-tight"
+            className="h-display text-[clamp(28px,3.8vw,52px)] leading-tight"
           >
-            Questions buyers ask.
+            DSR Infinity Kondapur FAQs.
           </h2>
           <p className="text-xs sm:text-sm text-taupe max-w-[40ch]">
-            Clear answers regarding RERA status, payment structures, project timelines, and clubhouse entitlements.
+            Clear answers on TS RERA P02400011218, unit sizes, payment structures, possession timelines, and clubhouse entitlements.
           </p>
           <EnquireButton
             className="btn-dark mt-2 w-full sm:w-auto self-start text-xs"

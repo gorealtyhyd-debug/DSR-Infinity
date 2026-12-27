@@ -24,9 +24,9 @@ export default function Amenities() {
         <div className="mt-2 sm:mt-3.5 flex flex-wrap items-end justify-between gap-3 sm:gap-4">
           <h2
             id="amenities-title"
-            className="h-display text-[clamp(28px,4.5vw,68px)]"
+            className="h-display text-[clamp(28px,4.4vw,64px)]"
           >
-            A clubhouse life, <em className="italic">inside the gates</em>
+            25+ Luxury Amenities, <em className="italic">inside the gates</em>
           </h2>
           <span className="text-[10px] sm:text-[11px] tracking-[.2em] text-foam/75">
             <span className="text-foam font-medium">0{i + 1}</span> / 0{FEATURED.length}

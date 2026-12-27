@@ -3,7 +3,7 @@ import { FACTS, HIGHLIGHTS } from '@/lib/data';
 import EnquireButton from './EnquireButton';
 
 export default function Overview() {
-  const words = ['Earth', 'Water', 'Fire', 'Space', 'Air', '3 · 3.5 · 4 BHK', 'RERA Coming Soon', 'Possession Dec 2031'];
+  const words = ['Earth', 'Water', 'Fire', 'Space', 'Air', '3 · 3.5 · 4 BHK', 'TS RERA: P02400011218', 'Possession Dec 2031'];
   return (
     <>
       <div aria-hidden className="w-full max-w-full overflow-hidden whitespace-nowrap bg-merlot py-3 sm:py-3.5 text-foam">
@@ -25,9 +25,9 @@ export default function Overview() {
         <div className="grid items-end gap-6 sm:gap-8 lg:grid-cols-2">
           <h2
             id="overview-title"
-            className="h-display text-[clamp(28px,4.5vw,76px)] leading-[1.04]"
+            className="h-display text-[clamp(28px,4.5vw,70px)] leading-[1.04]"
           >
-            A masterplan built<br />like a <em className="italic">wellness</em> instrument.
+            DSR Infinity Kondapur:<br />a <em className="italic">wellness</em> masterplan.
           </h2>
           <p className="max-w-[56ch] text-[clamp(14px,1.15vw,18px)] leading-relaxed text-taupe">
             DSR Infinity Kondapur (Infinity by DSR Infra) is a new-launch luxury gated community by DSR Infra &amp; DSR Group on Narne Estates Road, Kondapur. Every architectural detail traces back to one of five elemental wings; the ground and first floors hold a 70,000 sq.ft. amenity sanctuary rising into G+49 sky towers.
@@ -56,7 +56,7 @@ export default function Overview() {
         <div className="grid gap-8 sm:gap-10 lg:grid-cols-[1.3fr_1fr]">
           <div className="relative flex min-h-[300px] sm:min-h-[400px] items-end overflow-hidden shadow-lg rounded-sm">
             <Image
-              src="/assets/images/clubhouse.jpg"
+              src="/assets/images/clubhouse.webp"
               alt="70,000 sq.ft. double-height Five Elements clubhouse at DSR Infinity Kondapur — Infinity by DSR Infra"
               fill
               sizes="(min-width:1024px) 60vw, 100vw"

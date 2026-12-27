@@ -43,6 +43,7 @@ const marqueeWords = [
   'Space',
   'Air',
   '3 · 3.5 · 4 BHK',
+  'TS RERA: P02400011218',
   'Priority Desk Active',
   'Direct Builder Pricing',
   'Target Dec 2031',
@@ -106,7 +107,7 @@ export default function ThankYouPage() {
       {/* Hero Section with Dusk Photography & Merlot Overlay */}
       <section className="relative flex min-h-[460px] sm:min-h-[520px] items-end w-full overflow-hidden pt-24 sm:pt-28">
         <Image
-          src="/assets/images/exterior.jpg"
+          src="/assets/images/exterior.webp"
           alt="DSR Infinity Sky Towers at dusk on Narne Estates Road, Kondapur"
           fill
           priority
@@ -284,7 +285,7 @@ export default function ThankYouPage() {
               className="group relative flex min-h-[300px] flex-col justify-end overflow-hidden rounded-sm border border-merlot/15 p-6 shadow-md"
             >
               <Image
-                src="/assets/images/clubhouse.jpg"
+                src="/assets/images/clubhouse.webp"
                 alt="70,000 sq.ft. Five Elements Clubhouse"
                 fill
                 sizes="(min-width: 1024px) 33vw, 100vw"
@@ -307,7 +308,7 @@ export default function ThankYouPage() {
               className="group relative flex min-h-[300px] flex-col justify-end overflow-hidden rounded-sm border border-merlot/15 p-6 shadow-md"
             >
               <Image
-                src="/assets/images/living.jpg"
+                src="/assets/images/living.webp"
                 alt="Luxury Residences Living Room"
                 fill
                 sizes="(min-width: 1024px) 33vw, 100vw"
@@ -330,7 +331,7 @@ export default function ThankYouPage() {
               className="group relative flex min-h-[300px] flex-col justify-end overflow-hidden rounded-sm border border-merlot/15 p-6 shadow-md"
             >
               <Image
-                src="/assets/images/exterior.jpg"
+                src="/assets/images/exterior.webp"
                 alt="11 Acres Land parcel and Sky Towers"
                 fill
                 sizes="(min-width: 1024px) 33vw, 100vw"

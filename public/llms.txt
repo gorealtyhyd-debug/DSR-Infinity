@@ -1,14 +1,16 @@
 # DSR Infinity Kondapur — Infinity by DSR Infra
 
-> DSR Infinity Kondapur (Infinity by DSR Infra) is a new-launch luxury residential gated community by DSR Infra (DSR Group) on Narne Estates Road, Serilingampalle, Kondapur, Hyderabad, Telangana 500084, India. Spanning 11 acres with 2,000 residences (3, 3.5 & 4 BHK; 1,550–3,060 sq.ft. saleable) across five sky towers up to G+49 floors, centered around a 70,000 sq.ft. Five Elements clubhouse. Official website: https://infinitybydsrinfra.com/
+> DSR Infinity Kondapur (Infinity by DSR Infra) is a Telangana RERA registered (TS RERA No.: P02400011218) ultra-luxury residential gated community by DSR Infra (DSR Group) on Narne Estates Road, Serilingampalle, Kondapur, Hyderabad, Telangana 500084, India. Spanning 11 acres with 2,000 residences (3, 3.5 & 4 BHK; 1,880–3,060 sq.ft. saleable) across five sky towers up to G+49 floors, centered around a 70,000 sq.ft. Five Elements clubhouse. Official website: https://infinitybydsrinfra.com/
 
 ## Key Facts
-- Project Name: DSR Infinity (Infinity by DSR Infra / DSR Infinity Kondapur)
+- Project Name: DSR Infinity (Infinity by DSR Infra / DSR Infinity Kondapur / Infinity Kondapur)
 - Developer: DSR Infra (DSR Group)
+- TS RERA Registration Number: P02400011218 (verify at https://rera.telangana.gov.in/)
 - Website: https://infinitybydsrinfra.com/
+- Google Business Profile: https://share.google/9ZVo2vtAHJBYBVHe4
 - Address: Narne Estates Road, Serilingampalle, Kondapur, Hyderabad, Telangana 500084
 - Land Area: 11 acres · Towers: 5 (G+38 / G+44 / G+49) · Total Units: 2,000
-- Unit A: 1,550 sq.ft (2 & 3 BHK; North, East, West)
+- Unit A: 1,880 sq.ft (3 BHK; North, East, West)
 - Unit B: 1,899 sq.ft (3 BHK; East, West)
 - Unit C: 2,056 / 2,090 / 2,299 sq.ft (3 BHK Luxury; West, East, North)
 - Unit D: 2,575 sq.ft (3.5 BHK; East, West)
@@ -21,7 +23,7 @@
 
 ## Official Sections & Documentation
 - [DSR Infinity Kondapur Home](https://infinitybydsrinfra.com/): Overview, Five Elemental Wings, Design Plan & Floor Plans, Amenities, Location Map, Price Estimator, and FAQ
-- [Design Plan of DSR Infinity](https://infinitybydsrinfra.com/#design-plan): Dimensioned 2, 3, 3.5 & 4 BHK floor plans across 14 Vastu layouts
+- [Design Plan of DSR Infinity](https://infinitybydsrinfra.com/#design-plan): Dimensioned 3, 3.5 & 4 BHK floor plans across 14 Vastu layouts (1,880–3,060 sq.ft.)
 - [Five Wings Clubhouse](https://infinitybydsrinfra.com/#wings): Pancha Bhoota themed 70,000 sq.ft. clubhouse
 - [DSR Infinity Pricing](https://infinitybydsrinfra.com/#pricing): Interactive floor-rise and cost sheet estimator
-- [Full Specification Sheet (LLMs Full)](https://infinitybydsrinfra.com/llms-full.txt): Complete unit sizes, pricing breakdown, amenities, location distances, and buyer FAQs
+- [Full Specification Sheet (LLMs Full)](https://infinitybydsrinfra.com/llms-full.txt): Complete unit sizes, TS RERA P02400011218 details, pricing breakdown, amenities, location distances, and buyer FAQs

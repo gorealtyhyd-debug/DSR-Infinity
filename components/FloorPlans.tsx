@@ -29,10 +29,10 @@ export default function FloorPlans() {
           <p className="eyebrow text-taupe">Design Plan of DSR Infinity · Master Plan &amp; Layouts</p>
           <h2
             id="plans-title"
-            className="font-serif text-[clamp(36px,5.2vw,76px)] font-light leading-[1.02] text-merlot"
+            className="font-serif text-[clamp(34px,4.8vw,72px)] font-light leading-[1.02] text-merlot"
           >
-            Design Plan of DSR Infinity<br />
-            <em className="italic font-light">Five typologies, fourteen layouts.</em>
+            DSR Infinity Floor Plans —<br />
+            <em className="italic font-light">1,880 to 3,060 sq.ft., 14 layouts.</em>
           </h2>
         </div>
         <p className="max-w-[34ch] text-xs sm:text-sm leading-relaxed text-taupe lg:text-right lg:mb-1">
@@ -165,11 +165,10 @@ export default function FloorPlans() {
           >
             <div className="relative h-full w-full max-h-[560px]">
               <Image
-                src={`/assets/images/plans/plan-${v.pg}.jpg`}
+                src={`/assets/images/plans/plan-${v.pg}.webp`}
                 alt={alt}
                 fill
                 sizes="(min-width: 1024px) 70vw, 100vw"
-                priority={ui === 4}
                 className="object-contain transition-transform duration-300 group-hover:scale-[1.01]"
               />
             </div>
@@ -243,6 +242,54 @@ export default function FloorPlans() {
         </div>
       </div>
 
+      {/* Crawlable Unit Size & Configuration Matrix for Buyers, Search & AI Overviews */}
+      <div className="mt-8 sm:mt-10 overflow-x-auto border border-merlot/20 bg-white rounded-[2px] shadow-sm">
+        <table className="w-full text-left border-collapse text-xs sm:text-sm">
+          <caption className="sr-only">
+            DSR Infinity Kondapur 3, 3.5 and 4 BHK Unit Sizes and Facings Breakdown
+          </caption>
+          <thead>
+            <tr className="border-b border-merlot/20 bg-[#f4eee4] text-[10px] uppercase tracking-[.2em] text-[#7d7168]">
+              <th scope="col" className="px-4 py-3.5 font-medium">Unit Series</th>
+              <th scope="col" className="px-4 py-3.5 font-medium">Configuration</th>
+              <th scope="col" className="px-4 py-3.5 font-medium">Saleable Area</th>
+              <th scope="col" className="px-4 py-3.5 font-medium">Vastu Facings</th>
+              <th scope="col" className="px-4 py-3.5 font-medium text-right">Floor Plan</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-merlot/15 text-merlot">
+            {UNITS.map((unit, idx) => {
+              const uniqueFacings = Array.from(new Set(unit.v.map((item) => item.f))).join(', ');
+              const exactSizes = Array.from(new Set(unit.v.map((item) => item.sq)))
+                .map((s) => `${s.toLocaleString('en-IN')} sq.ft`)
+                .join(' / ');
+              return (
+                <tr key={unit.id} className="hover:bg-foam/60 transition-colors">
+                  <th scope="row" className="px-4 py-3.5 font-serif text-base font-normal whitespace-nowrap">
+                    Unit {unit.id}
+                  </th>
+                  <td className="px-4 py-3.5 whitespace-nowrap">{unit.bhk}</td>
+                  <td className="px-4 py-3.5 tabular-nums whitespace-nowrap font-medium">{exactSizes}</td>
+                  <td className="px-4 py-3.5 text-taupe">{uniqueFacings}</td>
+                  <td className="px-4 py-3.5 text-right whitespace-nowrap">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setUi(idx);
+                        setVi(0);
+                      }}
+                      className="text-[11px] uppercase tracking-[.16em] text-merlot underline underline-offset-4 hover:text-merlot-deep font-medium"
+                    >
+                      View Plan
+                    </button>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+
       {/* Fullscreen High-Resolution Zoom Modal */}
       {zoom && (
         <div
@@ -280,12 +327,11 @@ export default function FloorPlans() {
           >
             <div className="relative aspect-[1905/1347] w-full min-h-[300px]">
               <Image
-                src={`/assets/images/plans/plan-${v.pg}.jpg`}
+                src={`/assets/images/plans/plan-${v.pg}.webp`}
                 alt={alt}
                 fill
                 sizes="100vw"
                 className="object-contain"
-                priority
               />
             </div>
           </div>

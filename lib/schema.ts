@@ -58,7 +58,7 @@ export function buildSchema() {
           cssSelector: ['#hero-title', '#overview-title', '#plans-title', '#location-title', '#faq-title'],
         },
         datePublished: '2026-07-11',
-        dateModified: '2026-12-26',
+        dateModified: '2026-12-27',
         breadcrumb: { '@id': id('breadcrumb') },
       },
       {
@@ -67,6 +67,7 @@ export function buildSchema() {
         name: 'DSR Infra (DSR Group)',
         alternateName: ['DSR Infra', 'DSR Group', 'Infinity by DSR Infra', 'DSR Builders Hyderabad'],
         url: baseUrl,
+        sameAs: [SITE.gbpUrl],
         logo: {
           '@type': 'ImageObject',
           url: `${SITE.url}/icon.svg`,
@@ -75,6 +76,7 @@ export function buildSchema() {
         knowsAbout: [
           'DSR Infinity Kondapur',
           'Infinity by DSR Infra',
+          'TS RERA P02400011218',
           'Luxury High-Rise Apartments in Kondapur',
           'Pancha Bhoota Five Elements Clubhouse Architecture',
           'West Hyderabad Residential Real Estate',
@@ -83,6 +85,7 @@ export function buildSchema() {
           { '@type': 'City', name: 'Hyderabad' },
           { '@type': 'Place', name: 'Kondapur, West Hyderabad' },
           { '@type': 'Place', name: 'Serilingampalle, Hyderabad' },
+          { '@type': 'Place', name: 'Madinaguda, Hyderabad' },
           { '@type': 'Place', name: 'HITEC City, Hyderabad' },
           { '@type': 'Place', name: 'Financial District, Hyderabad' },
         ],
@@ -102,6 +105,12 @@ export function buildSchema() {
         ],
         description: SITE.description,
         url: baseUrl,
+        sameAs: [SITE.gbpUrl],
+        identifier: {
+          '@type': 'PropertyValue',
+          name: 'Telangana RERA Registration Number',
+          value: SITE.reraNumber,
+        },
         address: addr,
         geo,
         containedInPlace: {
@@ -144,10 +153,11 @@ export function buildSchema() {
           { '@type': 'PropertyValue', name: 'Land Parcel', value: '11 Acres' },
           { '@type': 'PropertyValue', name: 'Towers', value: '5 Sky Towers (G+38 / G+44 / G+49)' },
           { '@type': 'PropertyValue', name: 'Total Residences', value: '2,000 Units' },
-          { '@type': 'PropertyValue', name: 'Saleable Area Range', value: '1,550 – 3,060 sq.ft.' },
+          { '@type': 'PropertyValue', name: 'Saleable Area Range', value: '1,880 – 3,060 sq.ft.' },
           { '@type': 'PropertyValue', name: 'Clubhouse Area', value: '70,000 sq.ft. Five Elements (Pancha Bhoota) Clubhouse' },
           { '@type': 'PropertyValue', name: 'Starting Price', value: '₹1.55 Cr onwards + PLC' },
           { '@type': 'PropertyValue', name: 'Target Possession', value: '01 December 2031' },
+          { '@type': 'PropertyValue', name: 'TS RERA Registration Number', value: SITE.reraNumber },
           { '@type': 'PropertyValue', name: 'RERA Status', value: SITE.reraStatus },
         ],
         amenityFeature: AMENITIES.map((n) => ({

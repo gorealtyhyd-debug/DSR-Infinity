@@ -15,16 +15,16 @@ export const FACTS = [
   { k: 'Residences', v: '2,000' },
   { k: 'Towers', v: '5 towers, G+38 / G+44 / G+49' },
   { k: 'Configurations', v: '3, 3.5 & 4 BHK' },
-  { k: 'Unit sizes', v: '1,550 – 3,060 sq.ft. saleable' },
+  { k: 'Unit sizes', v: '1,880 – 3,060 sq.ft. saleable' },
   { k: 'Clubhouse', v: '70,000 sq.ft. Five Elements clubhouse' },
   { k: 'Starting price', v: '₹1.55 Cr onwards + PLC' },
-  { k: 'RERA Status', v: 'Coming Soon (Under Process)' },
+  { k: 'TS RERA No.', v: 'P02400011218' },
   { k: 'Possession', v: 'Target 01 December 2031' },
   { k: 'Status', v: 'New launch — EOI open' },
 ];
 
 export const HIGHLIGHTS = [
-  { title: '11-acre address', body: 'Five sky towers set in landscaped parkland, with residences from 1,550 to 3,060 sq.ft.' },
+  { title: '11-acre address', body: 'Five sky towers set in landscaped parkland, with residences from 1,880 to 3,060 sq.ft.' },
   { title: '2,000 residences', body: '3, 3.5 and 4 BHK homes rising to G+49 floors.' },
   { title: '70,000 sq.ft clubhouse', body: 'A double-height wellness sanctuary with hydrotherapy pools and cryo pods.' },
   { title: 'Five elemental wings', body: 'Earth, Water, Fire, Space and Air — each shaping a dedicated wing.' },
@@ -44,7 +44,7 @@ export const WINGS: Wing[] = [
 export type Variant = { f: 'North' | 'East' | 'West'; bhk: string; sq: number; pg: number };
 export type Unit = { id: string; bhk: string; range: string; v: Variant[] };
 export const UNITS: Unit[] = [
-  { id: 'A', bhk: '2 & 3 BHK', range: '1,550 sq.ft', v: [{ f: 'North', bhk: '3 BHK', sq: 1550, pg: 10 }, { f: 'East', bhk: '3 BHK', sq: 1550, pg: 11 }, { f: 'West', bhk: '3 BHK', sq: 1550, pg: 12 }, { f: 'East', bhk: '2 BHK', sq: 1550, pg: 13 }, { f: 'North', bhk: '2 BHK', sq: 1550, pg: 14 }] },
+  { id: 'A', bhk: '3 BHK', range: '1,880 sq.ft', v: [{ f: 'North', bhk: '3 BHK', sq: 1880, pg: 10 }, { f: 'East', bhk: '3 BHK', sq: 1880, pg: 11 }, { f: 'West', bhk: '3 BHK', sq: 1880, pg: 12 }, { f: 'East', bhk: '3 BHK', sq: 1880, pg: 13 }, { f: 'North', bhk: '3 BHK', sq: 1880, pg: 14 }] },
   { id: 'B', bhk: '3 BHK', range: '1,899 sq.ft', v: [{ f: 'West', bhk: '3 BHK', sq: 1899, pg: 8 }, { f: 'East', bhk: '3 BHK', sq: 1899, pg: 9 }] },
   { id: 'C', bhk: '3 BHK Luxury', range: '2,056 – 2,299 sq.ft', v: [{ f: 'West', bhk: '3 BHK', sq: 2056, pg: 5 }, { f: 'East', bhk: '3 BHK', sq: 2090, pg: 6 }, { f: 'North', bhk: '3 BHK', sq: 2299, pg: 7 }] },
   { id: 'D', bhk: '3.5 BHK', range: '2,575 sq.ft', v: [{ f: 'West', bhk: '3.5 BHK', sq: 2575, pg: 3 }, { f: 'East', bhk: '3.5 BHK', sq: 2575, pg: 4 }] },
@@ -52,12 +52,12 @@ export const UNITS: Unit[] = [
 ];
 
 export const FEATURED = [
-  { img: '/assets/images/clubhouse.jpg', pos: 'center', tag: 'Clubhouse · Ground + 1', name: 'Five Elements Clubhouse', body: '70,000 sq.ft. of double-height wellness — pools, lounges, gym and banquet under one roof.' },
-  { img: '/assets/images/exterior.jpg', pos: '50% 94%', tag: 'Podium · Water wing', name: 'Infinity Pool', body: 'A glass-edged infinity pool along the podium, framed by palms and lit for evenings.' },
-  { img: '/assets/images/clubhouse.jpg', pos: '50% 88%', tag: 'Clubhouse · Water wing', name: 'Hydrotherapy Pool', body: 'Recovery pools with thermal plunge and aquatic relaxation loungers.' },
-  { img: '/assets/images/living.jpg', pos: 'center', tag: 'Clubhouse · Space wing', name: 'Mini Theatre & Lounge', body: 'A private screening lounge and star lounge for quiet evenings.' },
-  { img: '/assets/images/exterior.jpg', pos: '50% 0%', tag: 'Rooftop · Air wing', name: 'Sky Decks', body: 'Sunrise yoga decks and breathing observatories high above Kondapur.' },
-  { img: '/assets/images/exterior.jpg', pos: '6% 96%', tag: '11 acres · Earth wing', name: 'Landscaped Parkland', body: 'Tree-lined trails, gardens, play lawns and an amphitheatre between five towers.' },
+  { img: '/assets/images/clubhouse.webp', pos: 'center', tag: 'Clubhouse · Ground + 1', name: 'Five Elements Clubhouse', body: '70,000 sq.ft. of double-height wellness — pools, lounges, gym and banquet under one roof.' },
+  { img: '/assets/images/exterior.webp', pos: '50% 94%', tag: 'Podium · Water wing', name: 'Infinity Pool', body: 'A glass-edged infinity pool along the podium, framed by palms and lit for evenings.' },
+  { img: '/assets/images/clubhouse.webp', pos: '50% 88%', tag: 'Clubhouse · Water wing', name: 'Hydrotherapy Pool', body: 'Recovery pools with thermal plunge and aquatic relaxation loungers.' },
+  { img: '/assets/images/living.webp', pos: 'center', tag: 'Clubhouse · Space wing', name: 'Mini Theatre & Lounge', body: 'A private screening lounge and star lounge for quiet evenings.' },
+  { img: '/assets/images/exterior.webp', pos: '50% 0%', tag: 'Rooftop · Air wing', name: 'Sky Decks', body: 'Sunrise yoga decks and breathing observatories high above Kondapur.' },
+  { img: '/assets/images/exterior.webp', pos: '6% 96%', tag: '11 acres · Earth wing', name: 'Landscaped Parkland', body: 'Tree-lined trails, gardens, play lawns and an amphitheatre between five towers.' },
 ];
 
 export const AMENITIES = ['Central park', 'Clubhouse', 'Infinity pool', 'Swimming pool', 'Hydrotherapy pool', 'Gymnasium', 'Infrared sauna', 'Mini theatre', 'Banquet hall', 'Co-working spaces', 'Indoor games', 'Star lounge', 'Multi-purpose court', 'Net cricket', 'Tennis court', 'Basketball', 'Badminton', 'Skating rink', 'Kids play area', 'Jogging track', 'Pet park', 'Temple complex', 'Amphitheatre', 'Sunrise yoga deck', 'Oxygen lounge'];
@@ -69,14 +69,14 @@ export const LOCATION = [
 
 export const FAQ = [
   { q: 'Who is the developer behind Infinity by DSR Infra (DSR Infinity Kondapur)?', a: 'DSR Infinity Kondapur — also known as Infinity by DSR Infra — is developed by DSR Infra (DSR Group), one of South India’s established luxury residential builders with landmark high-rise communities across Hyderabad and Bengaluru.' },
-  { q: 'What configurations and prices are offered at DSR Infinity Kondapur?', a: 'DSR Infinity Kondapur offers 3, 3.5 and 4 BHK residences from 1,550 to 3,060 sq.ft. saleable across five sky towers (G+38/44/49) — exact sizes: 1,550 sq.ft (Unit A), 1,899 sq.ft (Unit B), 2,056 / 2,090 / 2,299 sq.ft (Unit C), 2,575 sq.ft (Unit D), and 3,060 sq.ft (Unit E) — with pricing starting at ₹1.55 Cr onwards + PLC.' },
+  { q: 'What configurations and prices are offered at DSR Infinity Kondapur?', a: 'DSR Infinity Kondapur offers 3, 3.5 and 4 BHK residences from 1,880 to 3,060 sq.ft. saleable across five sky towers (G+38/44/49) — exact sizes: 1,880 sq.ft (Unit A), 1,899 sq.ft (Unit B), 2,056 / 2,090 / 2,299 sq.ft (Unit C), 2,575 sq.ft (Unit D), and 3,060 sq.ft (Unit E) — with pricing starting at ₹1.55 Cr onwards + PLC.' },
   { q: 'Where can I check the Design Plan of DSR Infinity and floor plans?', a: 'All 14 dimensioned Vastu-compliant layouts across Units A, B, C, D and E (East, West and North facing) are available in the Design Plan of DSR Infinity section above, along with instant PDF brochure and cost sheet requests.' },
   { q: 'When is possession of DSR Infinity?', a: 'Target possession is 01 December 2031. Ground development and foundation work are underway as of July 2026.' },
   { q: 'Where exactly is DSR Infinity located?', a: 'DSR Infinity Kondapur is located on Narne Estates Road, Serilingampalle, Kondapur, Hyderabad 500084 — about 6 minutes to GSM Mall, 7 minutes to Lingampalli station and 10 minutes to HITEC City.' },
   { q: 'What is in the Five Elements clubhouse?', a: 'A 70,000 sq.ft. double-height clubhouse with 25+ amenities across Earth, Water, Fire, Space and Air wings — infinity pool, hydrotherapy pool, gym, mini theatre, co-working suites, banquet hall and temple complex.' },
   { q: 'Is the project approved for home loans?', a: 'Yes — pre-approved by SBI, HDFC, ICICI, Axis, Kotak, Bank of Baroda, Citi and Union Bank. Construction-linked plans allow up to 90% loan eligibility.' },
   { q: 'Is there any brokerage?', a: 'No. You connect directly with authorised representatives for baseline builder pricing — 0% brokerage and priority unit selection.' },
-  { q: 'What is the RERA registration status?', a: 'RERA is Coming Soon (currently under process / new launch). Complete regulatory documentation and technical approvals are underway per Telangana RERA guidelines.' },
+  { q: 'What is the RERA registration number for DSR Infinity Kondapur?', a: 'DSR Infinity Kondapur is registered under Telangana RERA with registration number P02400011218. Buyers can verify all statutory approvals on the official Telangana RERA portal (rera.telangana.gov.in).' },
 ];
 
 export const PRICING = { base: 9000, infra: 250, parking: 400000, legal: 30000, deposit: 50000, eastPlc: 150 };
