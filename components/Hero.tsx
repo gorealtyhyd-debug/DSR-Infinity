@@ -16,7 +16,7 @@ export default function Hero() {
       className="relative flex min-h-[min(90vh,860px)] items-end w-full max-w-full overflow-hidden"
     >
       <Image
-        src="/assets/images/exterior.webp"
+        src="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.webp"
         alt="DSR Infinity Kondapur — Infinity by DSR Infra sky towers at dusk on Narne Estates Road"
         fill
         priority

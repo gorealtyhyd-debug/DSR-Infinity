@@ -19,11 +19,15 @@
 - Pricing: Starting ₹1.55 Cr onwards + PLC; base ₹9,000/sq.ft; floor rise ₹30/sq.ft/floor (10–19), ₹50/sq.ft/floor (20+); East PLC ₹150/sq.ft; infrastructure ₹250/sq.ft; car parking ₹4,00,000
 - Possession Target: 01 December 2031
 - Home Loans: Pre-approved by SBI, HDFC, ICICI, Axis, Kotak, Bank of Baroda, Citi, Union Bank
-- Connectivity: KIMS 5 min · GSM Mall 6 min · Lingampalli station 7 min · University of Hyderabad 8 min · HITEC City 10 min · Financial District 15 min · RGIA 35 min
+- Connectivity: KIMS 5 min (4 km) · GSM Mall 6 min · Lingampalli station 7 min · CHIREC & UoH 8 min · HITEC City 10 min (5 km) · Raidurg Metro 6 km · Financial District 15 min (8 km) · RGIA 35 min
+- Architecture & Specs: Designed by Atom Design (Bangkok), structural engineering by Bollinger + Grohmann; 5 towers (Space, Earth, Fire, Water, Air — Towers 1 & 5: 49 floors, Towers 2 & 4: 44 floors, Tower 3: 38 floors) with Infinite Loop rooftop sky-bridge; 11-ft floor-to-floor height, 8-ft corridors, 22-ft themed tower lobbies, ~20m tower spacing, 4 basement parking levels (~3,900 cars / ~2,900 two-wheelers)
 
-## Official Sections & Documentation
-- [DSR Infinity Kondapur Home](https://infinitybydsrinfra.com/): Overview, Five Elemental Wings, Design Plan & Floor Plans, Amenities, Location Map, Price Estimator, and FAQ
-- [Design Plan of DSR Infinity](https://infinitybydsrinfra.com/#design-plan): Dimensioned 3, 3.5 & 4 BHK floor plans across 14 Vastu layouts (1,880–3,060 sq.ft.)
-- [Five Wings Clubhouse](https://infinitybydsrinfra.com/#wings): Pancha Bhoota themed 70,000 sq.ft. clubhouse
-- [DSR Infinity Pricing](https://infinitybydsrinfra.com/#pricing): Interactive floor-rise and cost sheet estimator
+## Official Pages & Documentation
+- [DSR Infinity Kondapur Home](https://infinitybydsrinfra.com/): 11-acre masterplan overview, TS RERA P02400011218, key highlights, unit summary, and buyer FAQs
+- [DSR Infinity Floor Plans](https://infinitybydsrinfra.com/floor-plans/): All 14 dimensioned Vastu 3, 3.5 & 4 BHK layouts (1,880–3,060 sq.ft.) across Units A to E
+- [Five Elements Clubhouse & Amenities](https://infinitybydsrinfra.com/amenities/): 70,000 sq.ft. Pancha Bhoota clubhouse (Earth, Water, Fire, Space, Air) and 25+ amenities
+- [Kondapur Location & Connectivity](https://infinitybydsrinfra.com/location/): Narne Estates Road map, commute times to HITEC City/ORR/Financial District, schools, hospitals, and GBP
+- [DSR Infinity Pricing & Cost Sheet](https://infinitybydsrinfra.com/pricing/): Starting ₹1.55 Cr onwards + PLC, interactive floor-rise calculator, CLP schedule, and approved banks
+- [DSR Infinity Buyer Guides](https://infinitybydsrinfra.com/guide/): Price breakdown, interactive home loan EMI calculator, TS RERA P02400011218 verification checklist, and Kondapur locality guide
+- [DSR Infinity Kondapur FAQs](https://infinitybydsrinfra.com/faqs/): 18 categorized buyer FAQs covering TS RERA P02400011218, 5 towers, density, Atom Design specs, parking, payment plans, and statutory costs
 - [Full Specification Sheet (LLMs Full)](https://infinitybydsrinfra.com/llms-full.txt): Complete unit sizes, TS RERA P02400011218 details, pricing breakdown, amenities, location distances, and buyer FAQs

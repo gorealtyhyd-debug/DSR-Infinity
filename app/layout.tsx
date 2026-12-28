@@ -80,13 +80,13 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     images: [
       {
-        url: `${SITE.url}/assets/images/exterior.jpg`,
+        url: `${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.jpg`,
         width: 1376,
         height: 768,
         alt: 'DSR Infinity Kondapur — Infinity by DSR Infra Sky Towers on Narne Estates Road',
       },
       {
-        url: `${SITE.url}/assets/images/clubhouse.jpg`,
+        url: `${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-clubhouse.jpg`,
         width: 1376,
         height: 768,
         alt: '70,000 sq.ft. Five Elements Clubhouse at DSR Infinity Kondapur',
@@ -98,7 +98,7 @@ export const metadata: Metadata = {
     title: SITE.title,
     description:
       'TS RERA P02400011218: Luxury 3, 3.5 & 4 BHK apartments (1,880–3,060 sq.ft.) at DSR Infinity Kondapur by DSR Infra. Starting ₹1.55 Cr onwards + PLC.',
-    images: [`${SITE.url}/assets/images/exterior.jpg`],
+    images: [`${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.jpg`],
   },
   robots: {
     index: true,
@@ -124,7 +124,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en-IN" className={`${serif.variable} ${sans.variable}`}>
       <head>
-        <link rel="preload" as="image" href="/assets/images/exterior.webp" type="image/webp" fetchPriority="high" />
         <link rel="alternate" type="text/plain" href="/llms.txt" title="DSR Infinity Kondapur — LLM Summary" />
         {/* Meta Pixel Code */}
         <script

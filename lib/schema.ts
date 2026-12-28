@@ -49,13 +49,13 @@ export function buildSchema() {
         mainEntity: { '@id': id('project') },
         primaryImageOfPage: {
           '@type': 'ImageObject',
-          url: `${SITE.url}/assets/images/exterior.jpg`,
+          url: `${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.jpg`,
           width: 1376,
           height: 768,
         },
         speakable: {
           '@type': 'SpeakableSpecification',
-          cssSelector: ['#hero-title', '#overview-title', '#plans-title', '#location-title', '#faq-title'],
+          cssSelector: ['#hero-title', '#overview-title', '#configurations-title', '#explore-pillars-title', '#faq-title'],
         },
         datePublished: '2026-07-11',
         dateModified: '2026-12-27',
@@ -129,21 +129,21 @@ export function buildSchema() {
         image: [
           {
             '@type': 'ImageObject',
-            url: `${SITE.url}/assets/images/exterior.jpg`,
+            url: `${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.jpg`,
             width: 1376,
             height: 768,
             caption: 'DSR Infinity Kondapur — Infinity by DSR Infra Sky Towers on Narne Estates Road',
           },
           {
             '@type': 'ImageObject',
-            url: `${SITE.url}/assets/images/clubhouse.jpg`,
+            url: `${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-clubhouse.jpg`,
             width: 1376,
             height: 768,
             caption: '70,000 sq.ft. Five Elements Clubhouse at DSR Infinity Kondapur',
           },
           {
             '@type': 'ImageObject',
-            url: `${SITE.url}/assets/images/living.jpg`,
+            url: `${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-living.jpg`,
             width: 1376,
             height: 768,
             caption: 'Luxury apartment living interiors at DSR Infinity Kondapur',
@@ -151,12 +151,15 @@ export function buildSchema() {
         ],
         additionalProperty: [
           { '@type': 'PropertyValue', name: 'Land Parcel', value: '11 Acres' },
-          { '@type': 'PropertyValue', name: 'Towers', value: '5 Sky Towers (G+38 / G+44 / G+49)' },
-          { '@type': 'PropertyValue', name: 'Total Residences', value: '2,000 Units' },
+          { '@type': 'PropertyValue', name: 'Towers', value: '5 Sky Towers (Space, Earth, Fire, Water, Air — Towers 1 & 5: 49 Fl, Towers 2 & 4: 44 Fl, Tower 3: 38 Fl with Infinite Loop Sky-Bridge)' },
+          { '@type': 'PropertyValue', name: 'Total Residences', value: '2,000 Units (8–11 units/floor, 10 passenger + 1 service lift/tower)' },
           { '@type': 'PropertyValue', name: 'Saleable Area Range', value: '1,880 – 3,060 sq.ft.' },
           { '@type': 'PropertyValue', name: 'Clubhouse Area', value: '70,000 sq.ft. Five Elements (Pancha Bhoota) Clubhouse' },
+          { '@type': 'PropertyValue', name: 'Architects & Structural Engineers', value: 'Atom Design (Bangkok) & Bollinger + Grohmann' },
+          { '@type': 'PropertyValue', name: 'Ceiling Height & Tower Spacing', value: '11-ft Floor-to-Floor Height, 8-ft Corridors, 22-ft Lobbies, ~20m Tower Spacing' },
+          { '@type': 'PropertyValue', name: 'Basement Parking', value: '4 Basement Levels (~3,900 Cars & ~2,900 Two-Wheelers)' },
           { '@type': 'PropertyValue', name: 'Starting Price', value: '₹1.55 Cr onwards + PLC' },
-          { '@type': 'PropertyValue', name: 'Target Possession', value: '01 December 2031' },
+          { '@type': 'PropertyValue', name: 'Target Possession', value: 'July to December 2031 (Target 01 December 2031)' },
           { '@type': 'PropertyValue', name: 'TS RERA Registration Number', value: SITE.reraNumber },
           { '@type': 'PropertyValue', name: 'RERA Status', value: SITE.reraStatus },
         ],
@@ -228,3 +231,127 @@ export function buildSchema() {
     ],
   };
 }
+
+export interface InnerPageSchemaInput {
+  slug: string;
+  title: string;
+  description: string;
+  breadcrumbName: string;
+  faqs: { q: string; a: string }[];
+  includeListing?: boolean;
+  includePlace?: boolean;
+}
+
+export function buildInnerPageSchema(input: InnerPageSchemaInput) {
+  const baseUrl = `${SITE.url}/`;
+  const pageUrl = `${SITE.url}/${input.slug}/`;
+  const id = (s: string) => `${SITE.url}/#${s}`;
+  const pageId = (s: string) => `${pageUrl}#${s}`;
+
+  const graph: Record<string, unknown>[] = [
+    {
+      '@type': 'WebPage',
+      '@id': pageId('webpage'),
+      url: pageUrl,
+      name: input.title,
+      description: input.description,
+      inLanguage: 'en-IN',
+      isPartOf: { '@id': id('website') },
+      about: { '@id': id('project') },
+      mainEntity: input.slug === 'faqs' ? { '@id': pageId('faq') } : { '@id': id('project') },
+      primaryImageOfPage: {
+        '@type': 'ImageObject',
+        url: `${SITE.url}/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.jpg`,
+        width: 1376,
+        height: 768,
+      },
+      speakable: {
+        '@type': 'SpeakableSpecification',
+        cssSelector: ['h1', 'h2'],
+      },
+      datePublished: '2026-12-27',
+      dateModified: '2026-12-27',
+      breadcrumb: { '@id': pageId('breadcrumb') },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': pageId('breadcrumb'),
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: baseUrl,
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: input.breadcrumbName,
+          item: pageUrl,
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': pageId('faq'),
+      mainEntity: input.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: f.a,
+        },
+      })),
+    },
+  ];
+
+  if (input.includeListing) {
+    graph.push({
+      '@type': 'RealEstateListing',
+      '@id': pageId('listing'),
+      name: 'DSR Infinity Kondapur Price List & Cost Sheet (3, 3.5 & 4 BHK)',
+      description: input.description,
+      url: pageUrl,
+      datePosted: '2026-12-27',
+      about: { '@id': id('project') },
+      offers: {
+        '@type': 'AggregateOffer',
+        priceCurrency: 'INR',
+        lowPrice: 15500000,
+        highPrice: 34750000,
+        offerCount: 5,
+        priceSpecification: {
+          '@type': 'UnitPriceSpecification',
+          priceCurrency: 'INR',
+          unitText: 'sq.ft',
+          price: 9000,
+        },
+        availability: 'https://schema.org/PreOrder',
+      },
+    });
+  }
+
+  if (input.includePlace) {
+    graph.push({
+      '@type': ['ApartmentComplex', 'Place'],
+      '@id': pageId('place'),
+      name: 'DSR Infinity Kondapur',
+      url: pageUrl,
+      sameAs: [SITE.gbpUrl],
+      identifier: {
+        '@type': 'PropertyValue',
+        name: 'Telangana RERA Registration Number',
+        value: SITE.reraNumber,
+      },
+      address: addr,
+      geo,
+      hasMap: SITE.mapsUrl,
+    });
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': graph,
+  };
+}
+

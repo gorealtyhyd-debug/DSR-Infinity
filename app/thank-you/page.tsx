@@ -26,7 +26,7 @@ import { SITE } from '@/lib/site';
 export const metadata: Metadata = {
   title: 'Thank You',
   description:
-    'Thank you for your enquiry regarding DSR Infinity Kondapur (Infinity by DSR Infra). Our sales specialist will connect with you shortly with the brochure, floor plans, and cost sheet.',
+    'Thank you for enquiring about DSR Infinity Kondapur (TS RERA P02400011218). Our sales desk will share the brochure, floor plans & cost sheet shortly.',
   alternates: {
     canonical: `${SITE.url}/thank-you/`,
   },
@@ -107,7 +107,7 @@ export default function ThankYouPage() {
       {/* Hero Section with Dusk Photography & Merlot Overlay */}
       <section className="relative flex min-h-[460px] sm:min-h-[520px] items-end w-full overflow-hidden pt-24 sm:pt-28">
         <Image
-          src="/assets/images/exterior.webp"
+          src="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.webp"
           alt="DSR Infinity Sky Towers at dusk on Narne Estates Road, Kondapur"
           fill
           priority
@@ -166,9 +166,9 @@ export default function ThankYouPage() {
                 <span className="text-[10px] sm:text-[11px] uppercase tracking-[.22em] text-taupe font-medium">
                   Status: Priority Confirmed
                 </span>
-                <span className="font-serif text-2xl sm:text-3xl text-merlot leading-tight">
+                <h2 className="font-serif text-2xl sm:text-3xl text-merlot leading-tight">
                   What Happens Next?
-                </span>
+                </h2>
               </div>
             </div>
 
@@ -253,7 +253,7 @@ export default function ThankYouPage() {
                 </a>
 
                 <Link
-                  href="/#plans"
+                  href="/floor-plans/"
                   className="btn-light text-xs py-3 px-6 flex items-center justify-center gap-2 rounded-xs border border-merlot/20 text-merlot"
                 >
                   <Compass className="h-4 w-4" />
@@ -281,11 +281,11 @@ export default function ThankYouPage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {/* Card 1 */}
             <Link
-              href="/#wings"
+              href="/amenities/"
               className="group relative flex min-h-[300px] flex-col justify-end overflow-hidden rounded-sm border border-merlot/15 p-6 shadow-md"
             >
               <Image
-                src="/assets/images/clubhouse.webp"
+                src="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-clubhouse.webp"
                 alt="70,000 sq.ft. Five Elements Clubhouse"
                 fill
                 sizes="(min-width: 1024px) 33vw, 100vw"
@@ -304,11 +304,11 @@ export default function ThankYouPage() {
 
             {/* Card 2 */}
             <Link
-              href="/#plans"
+              href="/floor-plans/"
               className="group relative flex min-h-[300px] flex-col justify-end overflow-hidden rounded-sm border border-merlot/15 p-6 shadow-md"
             >
               <Image
-                src="/assets/images/living.webp"
+                src="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-living.webp"
                 alt="Luxury Residences Living Room"
                 fill
                 sizes="(min-width: 1024px) 33vw, 100vw"
@@ -327,11 +327,11 @@ export default function ThankYouPage() {
 
             {/* Card 3 */}
             <Link
-              href="/#location"
+              href="/location/"
               className="group relative flex min-h-[300px] flex-col justify-end overflow-hidden rounded-sm border border-merlot/15 p-6 shadow-md"
             >
               <Image
-                src="/assets/images/exterior.webp"
+                src="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.webp"
                 alt="11 Acres Land parcel and Sky Towers"
                 fill
                 sizes="(min-width: 1024px) 33vw, 100vw"

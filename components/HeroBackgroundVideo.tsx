@@ -40,14 +40,14 @@ export default function HeroBackgroundVideo() {
       loop
       playsInline
       preload="metadata"
-      poster="/assets/images/exterior.jpg"
+      poster="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.jpg"
       onCanPlay={() => setReady(true)}
       onPlaying={() => setReady(true)}
       className={`pointer-events-none absolute inset-0 h-full w-full object-cover object-[50%_35%] transition-opacity duration-1000 ${
         ready ? 'opacity-100' : 'opacity-0'
       }`}
     >
-      <source src="/assets/video/hero-preview.mp4?v=5elements" type="video/mp4" />
+      <source src="/assets/video/dsr-infinity-kondapur-3BHK-Apartments-hero-preview.mp4?v=5elements" type="video/mp4" />
     </video>
   );
 }

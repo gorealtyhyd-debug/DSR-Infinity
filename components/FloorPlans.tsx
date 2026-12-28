@@ -165,7 +165,7 @@ export default function FloorPlans() {
           >
             <div className="relative h-full w-full max-h-[560px]">
               <Image
-                src={`/assets/images/plans/plan-${v.pg}.webp`}
+                src={`/assets/images/plans/dsr-infinity-kondapur-3BHK-Apartments-plan-${v.pg}.webp`}
                 alt={alt}
                 fill
                 sizes="(min-width: 1024px) 70vw, 100vw"
@@ -327,7 +327,7 @@ export default function FloorPlans() {
           >
             <div className="relative aspect-[1905/1347] w-full min-h-[300px]">
               <Image
-                src={`/assets/images/plans/plan-${v.pg}.webp`}
+                src={`/assets/images/plans/dsr-infinity-kondapur-3BHK-Apartments-plan-${v.pg}.webp`}
                 alt={alt}
                 fill
                 sizes="100vw"

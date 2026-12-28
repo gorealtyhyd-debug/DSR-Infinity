@@ -19,6 +19,9 @@ AddDefaultCharset UTF-8
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
   RewriteRule ^index\.html$ / [L,R=301]
 
+  # Canonicalize .html inner page URLs → trailing-slash directories
+  RewriteRule ^(floor-plans|amenities|location|pricing|guide|faqs)\.html$ /$1/ [L,R=301,NC]
+
   # Clean URLs: /page → /page.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d

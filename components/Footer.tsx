@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { SITE } from '@/lib/site';
 import { NAV } from '@/lib/data';
 
@@ -48,11 +49,11 @@ export default function Footer() {
           </p>
         </div>
 
-        <nav aria-label="Footer sections" className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-merlot/15 pt-4 text-[10px] sm:text-[11px] uppercase tracking-[.16em] text-taupe">
+        <nav aria-label="Footer navigation" className="flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-merlot/15 pt-4 text-[10px] sm:text-[11px] uppercase tracking-[.16em] text-taupe">
           {NAV.map((n) => (
-            <a key={n.href} href={`/${n.href}`} className="hover:text-merlot transition-colors">
+            <Link key={n.href} href={n.href} className="hover:text-merlot transition-colors">
               {n.label}
-            </a>
+            </Link>
           ))}
           <a
             href={SITE.gbpUrl}

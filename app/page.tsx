@@ -2,11 +2,7 @@ import { buildSchema } from '@/lib/schema';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Overview from '@/components/Overview';
-import FiveWings from '@/components/FiveWings';
-import FloorPlans from '@/components/FloorPlans';
-import Amenities from '@/components/Amenities';
-import Location from '@/components/Location';
-import Pricing from '@/components/Pricing';
+import HomeHub from '@/components/HomeHub';
 import Faq from '@/components/Faq';
 import Footer from '@/components/Footer';
 
@@ -18,11 +14,7 @@ export default function Page() {
       <main className="w-full max-w-full overflow-x-hidden">
         <Hero />
         <Overview />
-        <FiveWings />
-        <FloorPlans />
-        <Amenities />
-        <Location />
-        <Pricing />
+        <HomeHub />
         <Faq />
       </main>
       <Footer />

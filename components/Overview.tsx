@@ -56,7 +56,7 @@ export default function Overview() {
         <div className="grid gap-8 sm:gap-10 lg:grid-cols-[1.3fr_1fr]">
           <div className="relative flex min-h-[300px] sm:min-h-[400px] items-end overflow-hidden shadow-lg rounded-sm">
             <Image
-              src="/assets/images/clubhouse.webp"
+              src="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-clubhouse.webp"
               alt="70,000 sq.ft. double-height Five Elements clubhouse at DSR Infinity Kondapur — Infinity by DSR Infra"
               fill
               sizes="(min-width:1024px) 60vw, 100vw"

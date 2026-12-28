@@ -3,9 +3,9 @@ export const SITE = {
   shortName: 'DSR Infinity',
   url: 'https://infinitybydsrinfra.com',
   domain: 'infinitybydsrinfra.com',
-  title: 'DSR Infinity Kondapur | Infinity by DSR Infra — 3, 3.5, 4 BHK Apartments in Kondapur',
+  title: 'DSR Infinity Kondapur | 3, 3.5 & 4 BHK Flats by DSR Infra',
   description:
-    'DSR Infinity Kondapur (Infinity by DSR Infra): TS RERA P02400011218 luxury 3, 3.5 & 4 BHK apartments (1,880–3,060 sq.ft.) from ₹1.55 Cr + PLC.',
+    'DSR Infinity Kondapur (TS RERA P02400011218): 3, 3.5 & 4 BHK luxury apartments (1,880–3,060 sq.ft.) on 11 acres, G+49 towers & 70K clubhouse. ₹1.55 Cr+.',
   reraNumber: 'P02400011218',
   reraStatus: 'TS RERA Approved — P02400011218',
   reraUrl: 'https://rera.telangana.gov.in/',

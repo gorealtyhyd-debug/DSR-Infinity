@@ -223,7 +223,7 @@ export default function FiveWings() {
               // eslint-disable-next-line @next/next/no-img-element
               <img
                 key={t.cap}
-                src="/assets/images/exterior.jpg"
+                src="/assets/images/dsr-infinity-kondapur-3BHK-Apartments-exterior.webp"
                 alt={t.alt}
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"
