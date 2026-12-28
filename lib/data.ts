@@ -3,8 +3,8 @@ export const NAV = [
   { href: '/floor-plans/', label: 'Floor Plans' },
   { href: '/amenities/', label: 'Amenities' },
   { href: '/location/', label: 'Location' },
-  { href: '/pricing/', label: 'Pricing' },
-  { href: '/guide/', label: 'Guide' },
+  { href: '/price/', label: 'Price' },
+  { href: '/guides/', label: 'Guides' },
   { href: '/faqs/', label: 'FAQs' },
 ];
 
@@ -103,7 +103,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
     id: 'configurations-pricing',
     title: 'Configurations & Pricing',
     eyebrow: '02 · Residences & Rates',
-    relatedHref: '/pricing/',
+    relatedHref: '/price/',
     relatedLabel: 'Open Interactive Cost Sheet Estimator',
     items: [
       {
@@ -187,7 +187,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
     id: 'parking-costs-approvals',
     title: 'Parking, Costs & Approvals',
     eyebrow: '06 · Financial & Logistics',
-    relatedHref: '/pricing/',
+    relatedHref: '/price/',
     relatedLabel: 'Calculate Your All-Inclusive Estimate',
     items: [
       {

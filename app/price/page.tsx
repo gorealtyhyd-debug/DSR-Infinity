@@ -19,10 +19,10 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: `${SITE.url}/pricing/` },
+  alternates: { canonical: `${SITE.url}/price/` },
   openGraph: {
     type: 'website',
-    url: `${SITE.url}/pricing/`,
+    url: `${SITE.url}/price/`,
     siteName: SITE.name,
     title: TITLE,
     description: DESCRIPTION,
@@ -39,10 +39,10 @@ export const metadata: Metadata = {
 
 export default function PricingPage() {
   const schema = buildInnerPageSchema({
-    slug: 'pricing',
+    slug: 'price',
     title: TITLE,
     description: DESCRIPTION,
-    breadcrumbName: 'Pricing',
+    breadcrumbName: 'Price',
     faqs: PAGE_FAQS.pricing,
     includeListing: true,
   });
@@ -53,7 +53,7 @@ export default function PricingPage() {
       <Header />
       <main className="w-full max-w-full overflow-x-hidden">
         <PageHero
-          breadcrumb="Pricing"
+          breadcrumb="Price"
           eyebrow="Transparent Cost Sheet · 0% Brokerage"
           title="DSR Infinity Kondapur Price &"
           emphasis="Cost Sheet Estimator"
@@ -168,7 +168,7 @@ export default function PricingPage() {
           context="Pricing FAQ Enquiry"
         />
 
-        <ExploreNext current="/pricing/" />
+        <ExploreNext current="/price/" />
       </main>
       <Footer />
     </>

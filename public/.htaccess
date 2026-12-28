@@ -20,7 +20,11 @@ AddDefaultCharset UTF-8
   RewriteRule ^index\.html$ / [L,R=301]
 
   # Canonicalize .html inner page URLs → trailing-slash directories
-  RewriteRule ^(floor-plans|amenities|location|pricing|guide|faqs)\.html$ /$1/ [L,R=301,NC]
+  RewriteRule ^(floor-plans|amenities|location|price|guides|faqs)\.html$ /$1/ [L,R=301,NC]
+
+  # Permanent 301 redirects for alternate slugs → canonical Google-indexed routes
+  RewriteRule ^pricing(?:\.html|/)?$ /price/ [L,R=301,NC]
+  RewriteRule ^guide(?:\.html|/)?$ /guides/ [L,R=301,NC]
 
   # Clean URLs: /page → /page.html
   RewriteCond %{REQUEST_FILENAME} !-f

@@ -86,7 +86,7 @@ export default function LocationPage() {
                   1,880–3,060 sq.ft. Floor Plans
                 </Link>{' '}
                 or calculate your investment on the{' '}
-                <Link href="/pricing/" className="text-merlot underline underline-offset-4 font-medium hover:text-merlot-deep">
+                <Link href="/price/" className="text-merlot underline underline-offset-4 font-medium hover:text-merlot-deep">
                   Price &amp; Cost Sheet
                 </Link>{' '}
                 page.

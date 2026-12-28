@@ -27,13 +27,13 @@ const LINKS = [
     desc: 'Minutes to KIMS, GSM Mall, HITEC City, ORR, Financial District, and CHIREC.',
   },
   {
-    href: '/pricing/',
+    href: '/price/',
     eyebrow: 'Cost Sheet',
     title: 'Price List & Payment Estimator',
     desc: 'Starting ₹1.55 Cr onwards + PLC, floor-rise calculator, CLP milestones & approved banks.',
   },
   {
-    href: '/guide/',
+    href: '/guides/',
     eyebrow: 'Buyer Guides',
     title: 'Price, EMI, RERA & Kondapur Guide',
     desc: 'Interactive EMI calculator, TS RERA P02400011218 due-diligence checklist & locality insights.',

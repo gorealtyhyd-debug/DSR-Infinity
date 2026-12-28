@@ -27,10 +27,10 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
-  alternates: { canonical: `${SITE.url}/guide/` },
+  alternates: { canonical: `${SITE.url}/guides/` },
   openGraph: {
     type: 'website',
-    url: `${SITE.url}/guide/`,
+    url: `${SITE.url}/guides/`,
     siteName: SITE.name,
     title: TITLE,
     description: DESCRIPTION,
@@ -100,10 +100,10 @@ const KONDAPUR_PILLARS = [
 
 export default function GuidePage() {
   const schema = buildInnerPageSchema({
-    slug: 'guide',
+    slug: 'guides',
     title: TITLE,
     description: DESCRIPTION,
-    breadcrumbName: 'Guide',
+    breadcrumbName: 'Guides',
     faqs: PAGE_FAQS.guide,
     includePlace: true,
   });
@@ -114,7 +114,7 @@ export default function GuidePage() {
       <Header />
       <main className="w-full max-w-full overflow-x-hidden">
         <PageHero
-          breadcrumb="Guide"
+          breadcrumb="Guides"
           eyebrow="Complete Homebuyer Handbook · Kondapur, West Hyderabad"
           title="DSR Infinity Buyer Guides:"
           emphasis="Price, EMI, RERA & Kondapur"
@@ -173,7 +173,7 @@ export default function GuidePage() {
                 </p>
               </div>
               <Link
-                href="/pricing/"
+                href="/price/"
                 className="inline-flex items-center gap-2 border border-merlot/30 bg-foam px-5 py-3 text-xs uppercase tracking-[.16em] text-merlot font-medium hover:bg-merlot hover:text-foam transition-colors rounded-[2px] self-start lg:self-auto"
               >
                 <span>Open Full Cost Sheet Estimator</span>
@@ -414,7 +414,7 @@ export default function GuidePage() {
           context="Guide Page · FAQ Enquiry"
         />
 
-        <ExploreNext current="/guide/" />
+        <ExploreNext current="/guides/" />
       </main>
       <Footer />
     </>

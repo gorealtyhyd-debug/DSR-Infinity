@@ -27,7 +27,7 @@
 - [DSR Infinity Floor Plans](https://infinitybydsrinfra.com/floor-plans/): All 14 dimensioned Vastu 3, 3.5 & 4 BHK layouts (1,880–3,060 sq.ft.) across Units A to E
 - [Five Elements Clubhouse & Amenities](https://infinitybydsrinfra.com/amenities/): 70,000 sq.ft. Pancha Bhoota clubhouse (Earth, Water, Fire, Space, Air) and 25+ amenities
 - [Kondapur Location & Connectivity](https://infinitybydsrinfra.com/location/): Narne Estates Road map, commute times to HITEC City/ORR/Financial District, schools, hospitals, and GBP
-- [DSR Infinity Pricing & Cost Sheet](https://infinitybydsrinfra.com/pricing/): Starting ₹1.55 Cr onwards + PLC, interactive floor-rise calculator, CLP schedule, and approved banks
-- [DSR Infinity Buyer Guides](https://infinitybydsrinfra.com/guide/): Price breakdown, interactive home loan EMI calculator, TS RERA P02400011218 verification checklist, and Kondapur locality guide
+- [DSR Infinity Price & Cost Sheet](https://infinitybydsrinfra.com/price/): Starting ₹1.55 Cr onwards + PLC, interactive floor-rise calculator, CLP schedule, and approved banks
+- [DSR Infinity Buyer Guides](https://infinitybydsrinfra.com/guides/): Price breakdown, interactive home loan EMI calculator, TS RERA P02400011218 verification checklist, and Kondapur locality guide
 - [DSR Infinity Kondapur FAQs](https://infinitybydsrinfra.com/faqs/): 18 categorized buyer FAQs covering TS RERA P02400011218, 5 towers, density, Atom Design specs, parking, payment plans, and statutory costs
 - [Full Specification Sheet (LLMs Full)](https://infinitybydsrinfra.com/llms-full.txt): Complete unit sizes, TS RERA P02400011218 details, pricing breakdown, amenities, location distances, and buyer FAQs

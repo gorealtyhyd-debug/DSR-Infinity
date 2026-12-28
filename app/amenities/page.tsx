@@ -74,7 +74,7 @@ export default function AmenitiesPage() {
                 3, 3.5 &amp; 4 BHK Floor Plans
               </Link>{' '}
               or estimate your all-inclusive cost on the{' '}
-              <Link href="/pricing/" className="text-merlot underline underline-offset-4 font-medium hover:text-merlot-deep">
+              <Link href="/price/" className="text-merlot underline underline-offset-4 font-medium hover:text-merlot-deep">
                 Pricing &amp; Cost Sheet
               </Link>{' '}
               page.

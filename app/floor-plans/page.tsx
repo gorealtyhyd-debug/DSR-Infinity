@@ -96,7 +96,7 @@ export default function FloorPlansPage() {
               </div>
               <p className="text-xs sm:text-sm text-taupe max-w-[44ch]">
                 Pair your preferred layout with exact floor-rise and PLC figures on our{' '}
-                <Link href="/pricing/" className="text-merlot underline underline-offset-4 font-medium hover:text-merlot-deep">
+                <Link href="/price/" className="text-merlot underline underline-offset-4 font-medium hover:text-merlot-deep">
                   DSR Infinity Price &amp; Cost Sheet Estimator
                 </Link>{' '}
                 or explore the{' '}

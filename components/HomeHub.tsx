@@ -65,7 +65,7 @@ export default function HomeHub() {
                 View All 14 Floor Plans
               </Link>
               <Link
-                href="/pricing/"
+                href="/price/"
                 className="btn border border-merlot/30 text-merlot hover:bg-merlot hover:text-foam text-xs px-5 py-2.5"
               >
                 Open Cost Sheet Estimator
@@ -130,13 +130,13 @@ export default function HomeHub() {
             </div>
             <div className="flex flex-col sm:flex-row flex-wrap gap-3 shrink-0">
               <Link
-                href="/pricing/"
+                href="/price/"
                 className="btn-light text-xs px-5 py-3 justify-center"
               >
                 Calculate Cost Sheet
               </Link>
               <Link
-                href="/guide/"
+                href="/guides/"
                 className="btn-ghost-light text-xs px-5 py-3 justify-center"
               >
                 EMI &amp; Buyer Guide
